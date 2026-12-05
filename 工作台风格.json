@@ -1,0 +1,6 @@
+{
+  "preset": "paper",
+  "density": "comfortable",
+  "layout": "columns",
+  "font": "system"
+}

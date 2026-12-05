@@ -1,0 +1,6302 @@
+{
+  "date": "2026-12-06",
+  "updated_at": "2026-12-06T01:10:42.856604+08:00",
+  "music": {
+    "groups": {
+      "multi": [
+        {
+          "title": "天龙八部之宿敌",
+          "artist": "许嵩",
+          "ranks": [
+            {
+              "label": "汽水热歌",
+              "rank": 1,
+              "url": "https://xingyuan.beer/board/qishui/qishui-hot"
+            },
+            {
+              "label": "QQ 抖音热歌",
+              "rank": 5,
+              "url": "https://y.qq.com/n/ryqq_v2/toplist/60"
+            },
+            {
+              "label": "网易云热歌",
+              "rank": 5,
+              "url": "https://xingyuan.beer/board/netease/netease-hot"
+            }
+          ],
+          "summary": "同歌名、同歌手见于 3 张榜。",
+          "url": "https://music.douyin.com/qishui/share/track?track_id=6849381964508596226",
+          "playback": "unchecked",
+          "action": "曲目页"
+        },
+        {
+          "title": "成全",
+          "artist": "江辰",
+          "ranks": [
+            {
+              "label": "网易云新歌",
+              "rank": 1,
+              "url": "https://xingyuan.beer/board/netease/netease-new"
+            },
+            {
+              "label": "网易云热歌",
+              "rank": 20,
+              "url": "https://xingyuan.beer/board/netease/netease-hot"
+            },
+            {
+              "label": "网易云飙升",
+              "rank": 24,
+              "url": "https://xingyuan.beer/board/netease/netease-rise"
+            }
+          ],
+          "summary": "同歌名、同歌手见于 3 张榜。",
+          "url": "https://music.163.com/song?id=3462903358",
+          "playback": "unchecked",
+          "action": "曲目页"
+        },
+        {
+          "title": "燕子",
+          "artist": "徐佳莹",
+          "ranks": [
+            {
+              "label": "网易云飙升",
+              "rank": 1,
+              "url": "https://xingyuan.beer/board/netease/netease-rise"
+            },
+            {
+              "label": "网易云新歌",
+              "rank": 6,
+              "url": "https://xingyuan.beer/board/netease/netease-new"
+            },
+            {
+              "label": "网易云热歌",
+              "rank": 61,
+              "url": "https://xingyuan.beer/board/netease/netease-hot"
+            }
+          ],
+          "summary": "同歌名、同歌手见于 3 张榜。",
+          "url": "https://music.163.com/song?id=3468651009",
+          "playback": "unchecked",
+          "action": "曲目页"
+        },
+        {
+          "title": "声音的隐喻",
+          "artist": "徐佳莹",
+          "ranks": [
+            {
+              "label": "网易云飙升",
+              "rank": 2,
+              "url": "https://xingyuan.beer/board/netease/netease-rise"
+            },
+            {
+              "label": "网易云新歌",
+              "rank": 7,
+              "url": "https://xingyuan.beer/board/netease/netease-new"
+            },
+            {
+              "label": "网易云热歌",
+              "rank": 64,
+              "url": "https://xingyuan.beer/board/netease/netease-hot"
+            }
+          ],
+          "summary": "同歌名、同歌手见于 3 张榜。",
+          "url": "https://music.163.com/song?id=3468651010",
+          "playback": "unchecked",
+          "action": "曲目页"
+        },
+        {
+          "title": "我好像在哪见过你",
+          "artist": "薛之谦",
+          "ranks": [
+            {
+              "label": "汽水热歌",
+              "rank": 4,
+              "url": "https://xingyuan.beer/board/qishui/qishui-hot"
+            },
+            {
+              "label": "QQ 抖音热歌",
+              "rank": 11,
+              "url": "https://y.qq.com/n/ryqq_v2/toplist/60"
+            },
+            {
+              "label": "网易云热歌",
+              "rank": 88,
+              "url": "https://xingyuan.beer/board/netease/netease-hot"
+            }
+          ],
+          "summary": "同歌名、同歌手见于 3 张榜。",
+          "url": "https://music.douyin.com/qishui/share/track?track_id=6778775242320906241",
+          "playback": "unchecked",
+          "action": "曲目页"
+        },
+        {
+          "title": "25°C",
+          "artist": "万妮达Vinida Weng",
+          "ranks": [
+            {
+              "label": "网易云新歌",
+              "rank": 5,
+              "url": "https://xingyuan.beer/board/netease/netease-new"
+            },
+            {
+              "label": "网易云飙升",
+              "rank": 37,
+              "url": "https://xingyuan.beer/board/netease/netease-rise"
+            },
+            {
+              "label": "网易云热歌",
+              "rank": 58,
+              "url": "https://xingyuan.beer/board/netease/netease-hot"
+            }
+          ],
+          "summary": "同歌名、同歌手见于 3 张榜。",
+          "url": "https://music.163.com/song?id=3463348970",
+          "playback": "unchecked",
+          "action": "曲目页"
+        },
+        {
+          "title": "烂奇迹(不小心惹了上帝)",
+          "artist": "杨羊烊",
+          "ranks": [
+            {
+              "label": "汽水新歌",
+              "rank": 6,
+              "url": "https://xingyuan.beer/board/qishui/qishui-new"
+            },
+            {
+              "label": "网易云新歌",
+              "rank": 12,
+              "url": "https://xingyuan.beer/board/netease/netease-new"
+            },
+            {
+              "label": "汽水热歌",
+              "rank": 37,
+              "url": "https://xingyuan.beer/board/qishui/qishui-hot"
+            }
+          ],
+          "summary": "同歌名、同歌手见于 3 张榜。",
+          "url": "https://music.douyin.com/qishui/share/track?track_id=7705267063577511990",
+          "playback": "unchecked",
+          "action": "曲目页"
+        },
+        {
+          "title": "愿与愁",
+          "artist": "林俊杰",
+          "ranks": [
+            {
+              "label": "QQ 抖音热歌",
+              "rank": 6,
+              "url": "https://y.qq.com/n/ryqq_v2/toplist/60"
+            },
+            {
+              "label": "网易云热歌",
+              "rank": 7,
+              "url": "https://xingyuan.beer/board/netease/netease-hot"
+            },
+            {
+              "label": "网易云飙升",
+              "rank": 59,
+              "url": "https://xingyuan.beer/board/netease/netease-rise"
+            }
+          ],
+          "summary": "同歌名、同歌手见于 3 张榜。",
+          "url": "https://y.qq.com/n/ryqq_v2/songDetail/003N7EbT2mUdPG",
+          "playback": "unchecked",
+          "action": "曲目页"
+        }
+      ],
+      "rising": [
+        {
+          "title": "谁会问我累不累（剪辑版5）",
+          "artist": "于洋",
+          "ranks": [
+            {
+              "label": "抖音飙升",
+              "rank": 1,
+              "url": "https://xingyuan.beer/board/douyin/douyin-music-rise"
+            }
+          ],
+          "summary": "抖音飙升榜第 1 名；这里显示榜位。",
+          "url": "https://www.douyin.com/music/7451592644307470377",
+          "playback": "unchecked",
+          "action": "原声页"
+        },
+        {
+          "title": "Falling again （剪辑版）",
+          "artist": "Lunak",
+          "ranks": [
+            {
+              "label": "抖音飙升",
+              "rank": 2,
+              "url": "https://xingyuan.beer/board/douyin/douyin-music-rise"
+            }
+          ],
+          "summary": "抖音飙升榜第 2 名；这里显示榜位。",
+          "url": "https://www.douyin.com/music/7507219580100659994",
+          "playback": "unchecked",
+          "action": "原声页"
+        },
+        {
+          "title": "加绒摇",
+          "artist": "罗一刻",
+          "ranks": [
+            {
+              "label": "抖音飙升",
+              "rank": 3,
+              "url": "https://xingyuan.beer/board/douyin/douyin-music-rise"
+            }
+          ],
+          "summary": "抖音飙升榜第 3 名；这里显示榜位。",
+          "url": "https://www.douyin.com/music/7500022718490839846",
+          "playback": "unchecked",
+          "action": "原声页"
+        },
+        {
+          "title": "妹似青山一枝梅（剪辑版2）",
+          "artist": "小田儿",
+          "ranks": [
+            {
+              "label": "抖音飙升",
+              "rank": 4,
+              "url": "https://xingyuan.beer/board/douyin/douyin-music-rise"
+            }
+          ],
+          "summary": "抖音飙升榜第 4 名；这里显示榜位。",
+          "url": "https://www.douyin.com/music/7486396253049128999",
+          "playback": "unchecked",
+          "action": "原声页"
+        },
+        {
+          "title": "九万字（我爱你苍凉双眼留有余温）",
+          "artist": "张靓颖",
+          "ranks": [
+            {
+              "label": "抖音飙升",
+              "rank": 5,
+              "url": "https://xingyuan.beer/board/douyin/douyin-music-rise"
+            }
+          ],
+          "summary": "抖音飙升榜第 5 名；这里显示榜位。",
+          "url": "https://www.douyin.com/music/7500947992883579657",
+          "playback": "unchecked",
+          "action": "原声页"
+        },
+        {
+          "title": "乐园",
+          "artist": "沧桑Cang333、虎皮蛋、曲甲",
+          "ranks": [
+            {
+              "label": "网易云飙升",
+              "rank": 3,
+              "url": "https://xingyuan.beer/board/netease/netease-rise"
+            }
+          ],
+          "summary": "网易云飙升榜第 3 名；这里显示榜位。",
+          "url": "https://music.163.com/song?id=2021379728",
+          "playback": "unchecked",
+          "action": "曲目页"
+        },
+        {
+          "title": "百年好合",
+          "artist": "徐佳莹",
+          "ranks": [
+            {
+              "label": "网易云飙升",
+              "rank": 4,
+              "url": "https://xingyuan.beer/board/netease/netease-rise"
+            }
+          ],
+          "summary": "网易云飙升榜第 4 名；这里显示榜位。",
+          "url": "https://music.163.com/song?id=3468651011",
+          "playback": "unchecked",
+          "action": "曲目页"
+        },
+        {
+          "title": "纯友谊",
+          "artist": "徐佳莹",
+          "ranks": [
+            {
+              "label": "网易云飙升",
+              "rank": 5,
+              "url": "https://xingyuan.beer/board/netease/netease-rise"
+            }
+          ],
+          "summary": "网易云飙升榜第 5 名；这里显示榜位。",
+          "url": "https://music.163.com/song?id=3468651013",
+          "playback": "unchecked",
+          "action": "曲目页"
+        }
+      ],
+      "bgm": [
+        {
+          "title": "喂养回忆（剪辑版）",
+          "artist": "井迪",
+          "ranks": [
+            {
+              "label": "抖音热歌",
+              "rank": 2,
+              "url": "https://xingyuan.beer/board/douyin/douyin-music-hot"
+            }
+          ],
+          "summary": "上榜名称带有配乐或剪辑版提示，可先试听核对。",
+          "url": "https://www.douyin.com/music/7711745520856221714",
+          "playback": "unchecked",
+          "action": "原声页"
+        },
+        {
+          "title": "Starlight (氛围纯享版)",
+          "artist": "BlastW",
+          "ranks": [
+            {
+              "label": "抖音热歌",
+              "rank": 3,
+              "url": "https://xingyuan.beer/board/douyin/douyin-music-hot"
+            }
+          ],
+          "summary": "上榜名称带有配乐或剪辑版提示，可先试听核对。",
+          "url": "https://www.douyin.com/music/7611367330401699891",
+          "playback": "unchecked",
+          "action": "原声页"
+        },
+        {
+          "title": "ICEMAN X Timeless（5757E Remix）（剪辑版）",
+          "artist": "5757E",
+          "ranks": [
+            {
+              "label": "抖音热歌",
+              "rank": 4,
+              "url": "https://xingyuan.beer/board/douyin/douyin-music-hot"
+            }
+          ],
+          "summary": "上榜名称带有配乐或剪辑版提示，可先试听核对。",
+          "url": "https://www.douyin.com/music/7614134406065145891",
+          "playback": "unchecked",
+          "action": "原声页"
+        },
+        {
+          "title": "幻昼3.0 (纯音版)",
+          "artist": "昨夜梦醒",
+          "ranks": [
+            {
+              "label": "抖音热歌",
+              "rank": 6,
+              "url": "https://xingyuan.beer/board/douyin/douyin-music-hot"
+            }
+          ],
+          "summary": "上榜名称带有配乐或剪辑版提示，可先试听核对。",
+          "url": "https://www.douyin.com/music/7603937793131841599",
+          "playback": "unchecked",
+          "action": "原声页"
+        },
+        {
+          "title": "来不及爱你-降速版",
+          "artist": "h3R3",
+          "ranks": [
+            {
+              "label": "抖音热歌",
+              "rank": 11,
+              "url": "https://xingyuan.beer/board/douyin/douyin-music-hot"
+            }
+          ],
+          "summary": "上榜名称带有配乐或剪辑版提示，可先试听核对。",
+          "url": "https://www.douyin.com/music/7541347542053636906",
+          "playback": "unchecked",
+          "action": "原声页"
+        },
+        {
+          "title": "传奇(Remix)",
+          "artist": "DJ不眠星",
+          "ranks": [
+            {
+              "label": "抖音热歌",
+              "rank": 12,
+              "url": "https://xingyuan.beer/board/douyin/douyin-music-hot"
+            }
+          ],
+          "summary": "上榜名称带有配乐或剪辑版提示，可先试听核对。",
+          "url": "https://www.douyin.com/music/7611130444843960337",
+          "playback": "unchecked",
+          "action": "原声页"
+        },
+        {
+          "title": "咏春 (氛围版)（Cover 七朵组合）",
+          "artist": "图钉姐",
+          "ranks": [
+            {
+              "label": "抖音热歌",
+              "rank": 13,
+              "url": "https://xingyuan.beer/board/douyin/douyin-music-hot"
+            }
+          ],
+          "summary": "上榜名称带有配乐或剪辑版提示，可先试听核对。",
+          "url": "https://www.douyin.com/music/7595207640864655369",
+          "playback": "unchecked",
+          "action": "原声页"
+        }
+      ]
+    },
+    "charts": [
+      {
+        "name": "Shazam 中国识曲榜",
+        "url": "https://www.shazam.com/charts/top-200/china",
+        "captured_at": "2026-12-06T01:10:42.856604+08:00",
+        "released_at": "",
+        "tracks": [
+          {
+            "rank": 1,
+            "title": "The Time of Walking On Remembrance",
+            "artists": [
+              "NELL"
+            ]
+          },
+          {
+            "rank": 2,
+            "title": "Love Options",
+            "artists": [
+              "BESTie"
+            ]
+          },
+          {
+            "rank": 3,
+            "title": "Call your name(i'm crying)",
+            "artists": [
+              "Clone Ellie"
+            ]
+          },
+          {
+            "rank": 4,
+            "title": "vintage vuitton",
+            "artists": [
+              "earfzilla"
+            ]
+          },
+          {
+            "rank": 5,
+            "title": "You Are All I Need",
+            "artists": [
+              "FLY COAST"
+            ]
+          },
+          {
+            "rank": 6,
+            "title": "好可惜 (DJ京仔版)",
+            "artists": [
+              "Ada Zhuang"
+            ]
+          },
+          {
+            "rank": 7,
+            "title": "DEPENDS",
+            "artists": [
+              "XG"
+            ]
+          },
+          {
+            "rank": 8,
+            "title": "不死总会出头 (Dj老哥版)",
+            "artists": [
+              "Chaofan Chang"
+            ]
+          },
+          {
+            "rank": 9,
+            "title": "Time Machine (feat. Aren Park)",
+            "artists": [
+              "mj apanay"
+            ]
+          },
+          {
+            "rank": 10,
+            "title": "Dust and Ashes",
+            "artists": [
+              "JJ Lin"
+            ]
+          },
+          {
+            "rank": 11,
+            "title": "嗖嗖哒",
+            "artists": [
+              "薛松"
+            ]
+          },
+          {
+            "rank": 12,
+            "title": "Recall of the Nine Gates (Super Slowed)",
+            "artists": [
+              "DJ Scuba 水猫"
+            ]
+          },
+          {
+            "rank": 13,
+            "title": "Blood Moon",
+            "artists": [
+              "VANTABLACK"
+            ]
+          },
+          {
+            "rank": 14,
+            "title": "一眼萬年",
+            "artists": [
+              "JJ Lin"
+            ]
+          },
+          {
+            "rank": 15,
+            "title": "伯虎说 (DJ版)",
+            "artists": [
+              "伯爵Johnny & Annie"
+            ]
+          },
+          {
+            "rank": 16,
+            "title": "A Step Back",
+            "artists": [
+              "Jay Chou"
+            ]
+          },
+          {
+            "rank": 17,
+            "title": "异想天开 (DJ光头版)",
+            "artists": [
+              "Shu Yang Liu"
+            ]
+          },
+          {
+            "rank": 18,
+            "title": "To My Youth (JP Ver.)",
+            "artists": [
+              "赤頬思春期"
+            ]
+          },
+          {
+            "rank": 19,
+            "title": "Run Away with Me",
+            "artists": [
+              "Carly Rae Jepsen"
+            ]
+          },
+          {
+            "rank": 20,
+            "title": "Talking to the Moon",
+            "artists": [
+              "Bruno Mars"
+            ]
+          },
+          {
+            "rank": 21,
+            "title": "天龍八部之宿敵",
+            "artists": [
+              "Vae Xu"
+            ]
+          },
+          {
+            "rank": 22,
+            "title": "I Am Fine",
+            "artists": [
+              "Yanzi Sun"
+            ]
+          },
+          {
+            "rank": 23,
+            "title": "Me Quedo",
+            "artists": [
+              "Daddy Yankee"
+            ]
+          },
+          {
+            "rank": 24,
+            "title": "Hair Like Snow",
+            "artists": [
+              "Jay Chou"
+            ]
+          },
+          {
+            "rank": 25,
+            "title": "Flower In A Hurricane",
+            "artists": [
+              "Justice, SZA, King Gizzard & The Lizard Wizard & Tame Impala"
+            ]
+          },
+          {
+            "rank": 26,
+            "title": "南宁故事(DJ佐罗)",
+            "artists": [
+              "Nong Hang"
+            ]
+          },
+          {
+            "rank": 27,
+            "title": "I'M A BLACKHOLE (STAR)",
+            "artists": [
+              "Odetari"
+            ]
+          },
+          {
+            "rank": 28,
+            "title": "Hong Kong (feat. 王菲季候風)",
+            "artists": [
+              "The Weeknd"
+            ]
+          },
+          {
+            "rank": 29,
+            "title": "Without knowing it all",
+            "artists": [
+              "LIM KIM"
+            ]
+          },
+          {
+            "rank": 30,
+            "title": "grey trails live on (纯享版)",
+            "artists": [
+              "外星猫牙牙乐"
+            ]
+          },
+          {
+            "rank": 31,
+            "title": "隔岸 (女版)",
+            "artists": [
+              "可楼"
+            ]
+          },
+          {
+            "rank": 32,
+            "title": "Gasolina",
+            "artists": [
+              "Daddy Yankee"
+            ]
+          },
+          {
+            "rank": 33,
+            "title": "TAKE ME",
+            "artists": [
+              "G-DRAGON"
+            ]
+          },
+          {
+            "rank": 34,
+            "title": "Way Back Home (feat. Conor Maynard) [Sam Feldt Edit]",
+            "artists": [
+              "SHAUN"
+            ]
+          },
+          {
+            "rank": 35,
+            "title": "Chen Zao",
+            "artists": [
+              "aMEI"
+            ]
+          },
+          {
+            "rank": 36,
+            "title": "Fever Pitch",
+            "artists": [
+              "Richz"
+            ]
+          },
+          {
+            "rank": 37,
+            "title": "Sir This Is A Cutthroat Fashion",
+            "artists": [
+              "Her Words Kill"
+            ]
+          },
+          {
+            "rank": 38,
+            "title": "Bless",
+            "artists": [
+              "Chen Jiang"
+            ]
+          },
+          {
+            "rank": 39,
+            "title": "99",
+            "artists": [
+              "Tizzy T"
+            ]
+          },
+          {
+            "rank": 40,
+            "title": "Se Me Nota (Agárrame) [Prod By B - One]",
+            "artists": [
+              "Chimbala & Omega"
+            ]
+          },
+          {
+            "rank": 41,
+            "title": "海屿你",
+            "artists": [
+              "馬也_Crabbit & Cole先生"
+            ]
+          },
+          {
+            "rank": 42,
+            "title": "白日梦醒",
+            "artists": [
+              "Taichu Zhou"
+            ]
+          },
+          {
+            "rank": 43,
+            "title": "Love is Blind (feat. Jung Kook)",
+            "artists": [
+              "CODE KUNST"
+            ]
+          },
+          {
+            "rank": 44,
+            "title": "Recall of the Nine Gates (Slowed)",
+            "artists": [
+              "DJ Scuba 水猫"
+            ]
+          },
+          {
+            "rank": 45,
+            "title": "Nicole Kidman",
+            "artists": [
+              "ADÉLA"
+            ]
+          },
+          {
+            "rank": 46,
+            "title": "Базовый минимум (Slow Version)",
+            "artists": [
+              "SABI & MIA BOYKA"
+            ]
+          },
+          {
+            "rank": 47,
+            "title": "The Way I Still Love You",
+            "artists": [
+              "Reynard Silva"
+            ]
+          },
+          {
+            "rank": 48,
+            "title": "Without Me",
+            "artists": [
+              "Eminem"
+            ]
+          },
+          {
+            "rank": 49,
+            "title": "淋一场雨",
+            "artists": [
+              "LBI"
+            ]
+          },
+          {
+            "rank": 50,
+            "title": "出现又离开 (Live)",
+            "artists": [
+              "Bruce Liang"
+            ]
+          },
+          {
+            "rank": 51,
+            "title": "八千里路明月照 (氛围版)",
+            "artists": [
+              "Zeguo classmate"
+            ]
+          },
+          {
+            "rank": 52,
+            "title": "Moonride",
+            "artists": [
+              "Hearts2Hearts"
+            ]
+          },
+          {
+            "rank": 53,
+            "title": "We Don't Talk Anymore (feat. Selena Gomez)",
+            "artists": [
+              "Charlie Puth"
+            ]
+          },
+          {
+            "rank": 54,
+            "title": "Arigatou",
+            "artists": [
+              "KOKIA"
+            ]
+          },
+          {
+            "rank": 55,
+            "title": "慌啥子嘛(网剧《走马上任》推广曲) [赵本山版]",
+            "artists": [
+              "赵本山"
+            ]
+          },
+          {
+            "rank": 56,
+            "title": "Wyw my sweetie #JerseyClub (Slowed)",
+            "artists": [
+              "nissi & 25Hzz"
+            ]
+          },
+          {
+            "rank": 57,
+            "title": "On the street (feat. ASH ISLAND)",
+            "artists": [
+              "Leellamarz"
+            ]
+          },
+          {
+            "rank": 58,
+            "title": "Call Your Name (Gv)",
+            "artists": [
+              "Hiroyuki Sawano"
+            ]
+          },
+          {
+            "rank": 59,
+            "title": "我還想她",
+            "artists": [
+              "JJ Lin"
+            ]
+          },
+          {
+            "rank": 60,
+            "title": "人生志在一博",
+            "artists": [
+              "李富贵"
+            ]
+          },
+          {
+            "rank": 61,
+            "title": "失憶",
+            "artists": [
+              "Fish Leong"
+            ]
+          },
+          {
+            "rank": 62,
+            "title": "Can We Kiss Forever? (feat. Adriana Proenza)",
+            "artists": [
+              "Kina"
+            ]
+          },
+          {
+            "rank": 63,
+            "title": "야간비행 (feat. 레이첼 야마가타)",
+            "artists": [
+              "Mc Sniper"
+            ]
+          },
+          {
+            "rank": 64,
+            "title": "Ivory Tower (feat. SennaRin)",
+            "artists": [
+              "Hiroyuki Sawano"
+            ]
+          },
+          {
+            "rank": 65,
+            "title": "Whatever Happens",
+            "artists": [
+              "Michael Jackson"
+            ]
+          },
+          {
+            "rank": 66,
+            "title": "慌啥子嘛",
+            "artists": [
+              "村口吴老二"
+            ]
+          },
+          {
+            "rank": 67,
+            "title": "You (feat. Travis Scott)",
+            "artists": [
+              "Don Toliver"
+            ]
+          },
+          {
+            "rank": 68,
+            "title": "Failure at love",
+            "artists": [
+              "Jay Chou"
+            ]
+          },
+          {
+            "rank": 69,
+            "title": "愛 請問怎麼走",
+            "artists": [
+              "A-Lin"
+            ]
+          },
+          {
+            "rank": 70,
+            "title": "Bye Bye",
+            "artists": [
+              "Mariah Carey"
+            ]
+          },
+          {
+            "rank": 71,
+            "title": "Closer (feat. Halsey)",
+            "artists": [
+              "The Chainsmokers"
+            ]
+          },
+          {
+            "rank": 72,
+            "title": "Go Easy (from GTAVI: The Album)",
+            "artists": [
+              "Dua Lipa"
+            ]
+          },
+          {
+            "rank": 73,
+            "title": "MR.SAYLESS (feat. 黄格雷)",
+            "artists": [
+              "THOME"
+            ]
+          },
+          {
+            "rank": 74,
+            "title": "We Never Beat",
+            "artists": [
+              "Miracle"
+            ]
+          },
+          {
+            "rank": 75,
+            "title": "Take Me Hands (feat. Cecile Corbel)",
+            "artists": [
+              "DAISHI DANCE"
+            ]
+          },
+          {
+            "rank": 76,
+            "title": "Copines",
+            "artists": [
+              "Aya Nakamura"
+            ]
+          },
+          {
+            "rank": 77,
+            "title": "Peace in the World",
+            "artists": [
+              "Kiiiu_"
+            ]
+          },
+          {
+            "rank": 78,
+            "title": "Byebye",
+            "artists": [
+              "Gary Chaw"
+            ]
+          },
+          {
+            "rank": 79,
+            "title": "烂奇迹(不小心惹了上帝)",
+            "artists": [
+              "杨羊烊."
+            ]
+          },
+          {
+            "rank": 80,
+            "title": "Sins Of The Father (feat. Bon Iver)",
+            "artists": [
+              "Daniel Caesar"
+            ]
+          },
+          {
+            "rank": 81,
+            "title": "Creepin' Up On You",
+            "artists": [
+              "Darren Hayes"
+            ]
+          },
+          {
+            "rank": 82,
+            "title": "GIve up",
+            "artists": [
+              "CJX7816"
+            ]
+          },
+          {
+            "rank": 83,
+            "title": "Insomnia",
+            "artists": [
+              "Craig David"
+            ]
+          },
+          {
+            "rank": 84,
+            "title": "Moonlight Shadow",
+            "artists": [
+              "Dana Winner"
+            ]
+          },
+          {
+            "rank": 85,
+            "title": "Eurasier (Trance Mix)",
+            "artists": [
+              "Hasenchat Music"
+            ]
+          },
+          {
+            "rank": 86,
+            "title": "Come Back To Me (Remastered 2026)",
+            "artists": [
+              "Utada"
+            ]
+          },
+          {
+            "rank": 87,
+            "title": "Baby (feat. Ludacris)",
+            "artists": [
+              "Justin Bieber"
+            ]
+          },
+          {
+            "rank": 88,
+            "title": "Базовый минимум",
+            "artists": [
+              "SABI & MIA BOYKA"
+            ]
+          },
+          {
+            "rank": 89,
+            "title": "That Girl",
+            "artists": [
+              "Olly Murs"
+            ]
+          },
+          {
+            "rank": 90,
+            "title": "Last Christmas (Single Version)",
+            "artists": [
+              "Wham!"
+            ]
+          },
+          {
+            "rank": 91,
+            "title": "情歌",
+            "artists": [
+              "Fish Leong"
+            ]
+          },
+          {
+            "rank": 92,
+            "title": "LEGACY",
+            "artists": [
+              "PIXY"
+            ]
+          },
+          {
+            "rank": 93,
+            "title": "Bre@th//Less",
+            "artists": [
+              "Hiroyuki Sawano"
+            ]
+          },
+          {
+            "rank": 94,
+            "title": "Angel",
+            "artists": [
+              "MFBTY"
+            ]
+          },
+          {
+            "rank": 95,
+            "title": "Lovers",
+            "artists": [
+              "Li Ronghao"
+            ]
+          },
+          {
+            "rank": 96,
+            "title": "SLOW MOTION (CASTLE. Remix)",
+            "artists": [
+              "Jonah Marais"
+            ]
+          },
+          {
+            "rank": 97,
+            "title": "Attachments (feat. Taliban Glizzy)",
+            "artists": [
+              "Pressa"
+            ]
+          },
+          {
+            "rank": 98,
+            "title": "Starboy (feat. Daft Punk)",
+            "artists": [
+              "The Weeknd"
+            ]
+          },
+          {
+            "rank": 99,
+            "title": "当我娶过她 (DJ默涵版伴奏)",
+            "artists": [
+              "何深彰"
+            ]
+          },
+          {
+            "rank": 100,
+            "title": "Something to Hope For",
+            "artists": [
+              "Phoebe Ryan"
+            ]
+          },
+          {
+            "rank": 101,
+            "title": "Не виновен",
+            "artists": [
+              "Icegergert & A-THIS 52"
+            ]
+          },
+          {
+            "rank": 102,
+            "title": "孤身 (DJ版)",
+            "artists": [
+              "万能公式"
+            ]
+          },
+          {
+            "rank": 103,
+            "title": "茉茉",
+            "artists": [
+              "Nzwin"
+            ]
+          },
+          {
+            "rank": 104,
+            "title": "Lonely (2021 Remastered)",
+            "artists": [
+              "Nana Darkman, Booya Family & NANA"
+            ]
+          },
+          {
+            "rank": 105,
+            "title": "Inner Light",
+            "artists": [
+              "Elderbrook & Bob Moses"
+            ]
+          },
+          {
+            "rank": 106,
+            "title": "Die For You",
+            "artists": [
+              "The Weeknd"
+            ]
+          },
+          {
+            "rank": 107,
+            "title": "CRY FOR ME featuring AMI",
+            "artists": [
+              "Michita"
+            ]
+          },
+          {
+            "rank": 108,
+            "title": "NEON",
+            "artists": [
+              "A2O & A2O LITE"
+            ]
+          },
+          {
+            "rank": 109,
+            "title": "敢愛敢做",
+            "artists": [
+              "George Lam"
+            ]
+          },
+          {
+            "rank": 110,
+            "title": "Call me up",
+            "artists": [
+              "Young Chop"
+            ]
+          },
+          {
+            "rank": 111,
+            "title": "Alegria (Video Mix) [feat. Ice Mc & Neon]",
+            "artists": [
+              "DJ Sanny J"
+            ]
+          },
+          {
+            "rank": 112,
+            "title": "哪里都是你",
+            "artists": [
+              "Young Captain"
+            ]
+          },
+          {
+            "rank": 113,
+            "title": "Kokoronashi (2017 Live Version)",
+            "artists": [
+              "majiko"
+            ]
+          },
+          {
+            "rank": 114,
+            "title": "失眠",
+            "artists": [
+              "Suki Low"
+            ]
+          },
+          {
+            "rank": 115,
+            "title": "Memories of You",
+            "artists": [
+              "Oliver John"
+            ]
+          },
+          {
+            "rank": 116,
+            "title": "Sunny Day",
+            "artists": [
+              "Jay Chou"
+            ]
+          },
+          {
+            "rank": 117,
+            "title": "Pa Pa Pa (云南打跳DJ)",
+            "artists": [
+              "阿米toofu"
+            ]
+          },
+          {
+            "rank": 118,
+            "title": "In the End (Mellen Gi Remix)",
+            "artists": [
+              "Tommee Profitt, Mellen Gi & Fleurie"
+            ]
+          },
+          {
+            "rank": 119,
+            "title": "Haru Haru",
+            "artists": [
+              "BIGBANG"
+            ]
+          },
+          {
+            "rank": 120,
+            "title": "SLICK X A Keeper (Remix)",
+            "artists": [
+              "阿米toofu"
+            ]
+          },
+          {
+            "rank": 121,
+            "title": "Burn This Shit Down (from GTAVI: The Album)",
+            "artists": [
+              "Travis Scott"
+            ]
+          },
+          {
+            "rank": 122,
+            "title": "Red High Heels",
+            "artists": [
+              "Tanya Chua"
+            ]
+          },
+          {
+            "rank": 123,
+            "title": "ME JALO",
+            "artists": [
+              "Fuerza Regida & Grupo Frontera"
+            ]
+          },
+          {
+            "rank": 124,
+            "title": "Beauty and a Beat (feat. Nicki Minaj)",
+            "artists": [
+              "Justin Bieber"
+            ]
+          },
+          {
+            "rank": 125,
+            "title": "玻璃",
+            "artists": [
+              "Gareth.T"
+            ]
+          },
+          {
+            "rank": 126,
+            "title": "Moonlight",
+            "artists": [
+              "XXXTENTACION"
+            ]
+          },
+          {
+            "rank": 127,
+            "title": "雨愛",
+            "artists": [
+              "Rainie Yang"
+            ]
+          },
+          {
+            "rank": 128,
+            "title": "是不是我不够成熟 总是自以为的拥有",
+            "artists": [
+              "响碎娇"
+            ]
+          },
+          {
+            "rank": 129,
+            "title": "謝謝一輩子",
+            "artists": [
+              "Jackie Chan"
+            ]
+          },
+          {
+            "rank": 130,
+            "title": "Negai Anokorono Kimie",
+            "artists": [
+              "MIREI"
+            ]
+          },
+          {
+            "rank": 131,
+            "title": "小半",
+            "artists": [
+              "Chen Li"
+            ]
+          },
+          {
+            "rank": 132,
+            "title": "最好的我 (feat. 龔芝怡)",
+            "artists": [
+              "Jaycee Chan"
+            ]
+          },
+          {
+            "rank": 133,
+            "title": "We Will",
+            "artists": [
+              "JJ Lin"
+            ]
+          },
+          {
+            "rank": 134,
+            "title": "我愛你",
+            "artists": [
+              "Faye Wong"
+            ]
+          },
+          {
+            "rank": 135,
+            "title": "Wonderful U (Demo Version)",
+            "artists": [
+              "AGA"
+            ]
+          },
+          {
+            "rank": 136,
+            "title": "Raindance",
+            "artists": [
+              "Dave & Tems"
+            ]
+          },
+          {
+            "rank": 137,
+            "title": "1000 Times+1",
+            "artists": [
+              "Patrick Brasca & mac ova seas"
+            ]
+          },
+          {
+            "rank": 138,
+            "title": "Anywhere Is",
+            "artists": [
+              "Enya"
+            ]
+          },
+          {
+            "rank": 139,
+            "title": "Yi Dian Dian Xi Huan (feat. Suffa)",
+            "artists": [
+              "AFÜ"
+            ]
+          },
+          {
+            "rank": 140,
+            "title": "Love Me Harder",
+            "artists": [
+              "Ariana Grande & The Weeknd"
+            ]
+          },
+          {
+            "rank": 141,
+            "title": "離開我的依賴",
+            "artists": [
+              "Evangeline"
+            ]
+          },
+          {
+            "rank": 142,
+            "title": "X (feat. LEE HI)",
+            "artists": [
+              "CODE KUNST"
+            ]
+          },
+          {
+            "rank": 143,
+            "title": "Skit",
+            "artists": [
+              "Er Ji"
+            ]
+          },
+          {
+            "rank": 144,
+            "title": "空空如也",
+            "artists": [
+              "Renran"
+            ]
+          },
+          {
+            "rank": 145,
+            "title": "主角 (《斗破苍穹》动画第五季片尾曲)",
+            "artists": [
+              "马里奥"
+            ]
+          },
+          {
+            "rank": 146,
+            "title": "我们都是渺小真实存在 (励志版DJ)",
+            "artists": [
+              "外星猫牙牙乐"
+            ]
+          },
+          {
+            "rank": 147,
+            "title": "塵埃 (Live)",
+            "artists": [
+              "Jia Jia"
+            ]
+          },
+          {
+            "rank": 148,
+            "title": "閉目入神",
+            "artists": [
+              "Ronald Cheng"
+            ]
+          },
+          {
+            "rank": 149,
+            "title": "Amaze Amaze Amaze (Life on Erid) [from \"Project Hail Mary\"]",
+            "artists": [
+              "Daniel Pemberton"
+            ]
+          },
+          {
+            "rank": 150,
+            "title": "Yi Xiao Jiang Hu (He Sheng Ban Zou Ban)",
+            "artists": [
+              "bluesky"
+            ]
+          },
+          {
+            "rank": 151,
+            "title": "Goodbye Blue",
+            "artists": [
+              "OllyStonexxx"
+            ]
+          },
+          {
+            "rank": 152,
+            "title": "Always Online",
+            "artists": [
+              "JJ Lin"
+            ]
+          },
+          {
+            "rank": 153,
+            "title": "當冬夜漸暖",
+            "artists": [
+              "Yanzi Sun"
+            ]
+          },
+          {
+            "rank": 154,
+            "title": "All I Want for Christmas Is You",
+            "artists": [
+              "Mariah Carey"
+            ]
+          },
+          {
+            "rank": 155,
+            "title": "那个女孩",
+            "artists": [
+              "江泽伟"
+            ]
+          },
+          {
+            "rank": 156,
+            "title": "零度结冰 (DJSrue版)",
+            "artists": [
+              "云音阁"
+            ]
+          },
+          {
+            "rank": 157,
+            "title": "Welcome Home, Son",
+            "artists": [
+              "Radical Face"
+            ]
+          },
+          {
+            "rank": 158,
+            "title": "Everywhere We Go (feat. 應采兒)",
+            "artists": [
+              "Edison Chen, Chef & MC Yan"
+            ]
+          },
+          {
+            "rank": 159,
+            "title": "Teeth",
+            "artists": [
+              "5 Seconds of Summer"
+            ]
+          },
+          {
+            "rank": 160,
+            "title": "KISS N TELL",
+            "artists": [
+              "aespa"
+            ]
+          },
+          {
+            "rank": 161,
+            "title": "Santa Tell Me",
+            "artists": [
+              "Ariana Grande"
+            ]
+          },
+          {
+            "rank": 162,
+            "title": "Call You Tonight",
+            "artists": [
+              "Whitney Houston"
+            ]
+          },
+          {
+            "rank": 163,
+            "title": "そばにいるね (feat. SoulJa)",
+            "artists": [
+              "青山テルマ feat. SoulJa"
+            ]
+          },
+          {
+            "rank": 164,
+            "title": "Ain't In LA",
+            "artists": [
+              "ADÉLA"
+            ]
+          },
+          {
+            "rank": 165,
+            "title": "Love Me",
+            "artists": [
+              "JMSN"
+            ]
+          },
+          {
+            "rank": 166,
+            "title": "DAY BY DAY",
+            "artists": [
+              "T-ara"
+            ]
+          },
+          {
+            "rank": 167,
+            "title": "I Miss You So (sodagreen Version)",
+            "artists": [
+              "sodagreen"
+            ]
+          },
+          {
+            "rank": 168,
+            "title": "心動一半",
+            "artists": [
+              "Gareth.T"
+            ]
+          },
+          {
+            "rank": 169,
+            "title": "陷阱",
+            "artists": [
+              "Wang Beiche"
+            ]
+          },
+          {
+            "rank": 170,
+            "title": "Insomnia",
+            "artists": [
+              "RIIZE"
+            ]
+          },
+          {
+            "rank": 171,
+            "title": "Shouldn't Be (feat. a-mei)",
+            "artists": [
+              "Jay Chou"
+            ]
+          },
+          {
+            "rank": 172,
+            "title": "The Spectre",
+            "artists": [
+              "Alan Walker"
+            ]
+          },
+          {
+            "rank": 173,
+            "title": "Bye Bye Monica",
+            "artists": [
+              "Brian Cheng"
+            ]
+          },
+          {
+            "rank": 174,
+            "title": "death bed (feat. beabadoobee) [coffee for your head]",
+            "artists": [
+              "Powfu"
+            ]
+          },
+          {
+            "rank": 175,
+            "title": "Secondhand (feat. Rema)",
+            "artists": [
+              "Don Toliver"
+            ]
+          },
+          {
+            "rank": 176,
+            "title": "BACK SEAT",
+            "artists": [
+              "JYJ"
+            ]
+          },
+          {
+            "rank": 177,
+            "title": "Wrong Love",
+            "artists": [
+              "Wang Leehom"
+            ]
+          },
+          {
+            "rank": 178,
+            "title": "The Dark Day (Remastered)",
+            "artists": [
+              "Yanzi Sun"
+            ]
+          },
+          {
+            "rank": 179,
+            "title": "Every Summertime",
+            "artists": [
+              "NIKI"
+            ]
+          },
+          {
+            "rank": 180,
+            "title": "My Love Mine All Mine",
+            "artists": [
+              "Mitski"
+            ]
+          },
+          {
+            "rank": 181,
+            "title": "Qi Tian",
+            "artists": [
+              "Zhang Yao"
+            ]
+          },
+          {
+            "rank": 182,
+            "title": "玄鳥",
+            "artists": [
+              "CashTrippy"
+            ]
+          },
+          {
+            "rank": 183,
+            "title": "不死鸟",
+            "artists": [
+              "Henry Huo"
+            ]
+          },
+          {
+            "rank": 184,
+            "title": "Bleeding Love",
+            "artists": [
+              "Qi Yuan"
+            ]
+          },
+          {
+            "rank": 185,
+            "title": "淡想",
+            "artists": [
+              "TommyChou"
+            ]
+          },
+          {
+            "rank": 186,
+            "title": "茶湯",
+            "artists": [
+              "Yisa Yu"
+            ]
+          },
+          {
+            "rank": 187,
+            "title": "Realize",
+            "artists": [
+              "Yanzi Sun"
+            ]
+          },
+          {
+            "rank": 188,
+            "title": "After Hours",
+            "artists": [
+              "The Weeknd"
+            ]
+          },
+          {
+            "rank": 189,
+            "title": "IF YOU",
+            "artists": [
+              "BIGBANG"
+            ]
+          },
+          {
+            "rank": 190,
+            "title": "绝命锋影",
+            "artists": [
+              "王者荣耀 & Matthew Carl Earl"
+            ]
+          },
+          {
+            "rank": 191,
+            "title": "The Wind",
+            "artists": [
+              "La Jiao"
+            ]
+          },
+          {
+            "rank": 192,
+            "title": "特別的人",
+            "artists": [
+              "Khalil Fong"
+            ]
+          },
+          {
+            "rank": 193,
+            "title": "Can't Breakup Girl, Can't Breakaway Boy (feat. Jung In)",
+            "artists": [
+              "Leessang"
+            ]
+          },
+          {
+            "rank": 194,
+            "title": "春娇与志明",
+            "artists": [
+              "Street Office GDC & 歐陽耀瑩"
+            ]
+          },
+          {
+            "rank": 195,
+            "title": "Letting Go",
+            "artists": [
+              "Tanya Chua"
+            ]
+          },
+          {
+            "rank": 196,
+            "title": "Nevada (feat. Cozi Zuehlsdorff)",
+            "artists": [
+              "Vicetone"
+            ]
+          },
+          {
+            "rank": 197,
+            "title": "喜歡兩個人",
+            "artists": [
+              "Julia Peng"
+            ]
+          },
+          {
+            "rank": 198,
+            "title": "Duvet",
+            "artists": [
+              "bôa"
+            ]
+          },
+          {
+            "rank": 199,
+            "title": "Fiction",
+            "artists": [
+              "BEAST"
+            ]
+          },
+          {
+            "rank": 200,
+            "title": "Hero",
+            "artists": [
+              "Meego"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "抖音热歌榜",
+        "url": "https://xingyuan.beer/board/douyin/douyin-music-hot",
+        "captured_at": "2026-12-06T01:05:04+08:00",
+        "released_at": "2026-12-04",
+        "tracks": [
+          {
+            "rank": 1,
+            "title": "Peach",
+            "artists": [
+              "Submerge沦陷"
+            ]
+          },
+          {
+            "rank": 2,
+            "title": "喂养回忆（剪辑版）",
+            "artists": [
+              "井迪"
+            ]
+          },
+          {
+            "rank": 3,
+            "title": "Starlight (氛围纯享版)",
+            "artists": [
+              "BlastW"
+            ]
+          },
+          {
+            "rank": 4,
+            "title": "ICEMAN X Timeless（5757E Remix）（剪辑版）",
+            "artists": [
+              "5757E"
+            ]
+          },
+          {
+            "rank": 5,
+            "title": "失眠了",
+            "artists": [
+              "吴琳珂Moske"
+            ]
+          },
+          {
+            "rank": 6,
+            "title": "幻昼3.0 (纯音版)",
+            "artists": [
+              "昨夜梦醒"
+            ]
+          },
+          {
+            "rank": 7,
+            "title": "如果我一颗心被你俘虏",
+            "artists": [
+              "好久不见"
+            ]
+          },
+          {
+            "rank": 8,
+            "title": "我和你要去闻闻新鲜的春天",
+            "artists": [
+              "梦翎"
+            ]
+          },
+          {
+            "rank": 9,
+            "title": "马年进行曲",
+            "artists": [
+              "行走的荷尔蒙"
+            ]
+          },
+          {
+            "rank": 10,
+            "title": "City In Slow time",
+            "artists": [
+              "Prologue"
+            ]
+          },
+          {
+            "rank": 11,
+            "title": "来不及爱你-降速版",
+            "artists": [
+              "h3R3"
+            ]
+          },
+          {
+            "rank": 12,
+            "title": "传奇(Remix)",
+            "artists": [
+              "DJ不眠星"
+            ]
+          },
+          {
+            "rank": 13,
+            "title": "咏春 (氛围版)（Cover 七朵组合）",
+            "artists": [
+              "图钉姐"
+            ]
+          },
+          {
+            "rank": 14,
+            "title": "心绪(我想要的只是你在我身边)",
+            "artists": [
+              "宇宙草"
+            ]
+          },
+          {
+            "rank": 15,
+            "title": "You And Me",
+            "artists": [
+              "Jamvana/ZEKEN"
+            ]
+          },
+          {
+            "rank": 16,
+            "title": "花间",
+            "artists": [
+              "演奏"
+            ]
+          },
+          {
+            "rank": 17,
+            "title": "别辜负眼前季节 (咏春DJ)",
+            "artists": [
+              "阿兰"
+            ]
+          },
+          {
+            "rank": 18,
+            "title": "ditto(氛围感)",
+            "artists": [
+              "@天子"
+            ]
+          },
+          {
+            "rank": 19,
+            "title": "拿下拿下（Cover 王者阿水 & 阿水）（剪辑版）",
+            "artists": [
+              "长顺"
+            ]
+          },
+          {
+            "rank": 20,
+            "title": "Someone In The Crowd(纯音乐)",
+            "artists": [
+              "BlastW"
+            ]
+          },
+          {
+            "rank": 21,
+            "title": "春风吹",
+            "artists": [
+              "方大同"
+            ]
+          },
+          {
+            "rank": 22,
+            "title": "你不必是一朵花（剪辑版）",
+            "artists": [
+              "J.H.H"
+            ]
+          },
+          {
+            "rank": 23,
+            "title": "几分之几（氛围r&b）（Cover 卢广仲）（剪辑版）",
+            "artists": [
+              "PPR"
+            ]
+          },
+          {
+            "rank": 24,
+            "title": "你说我们星座不相配 (Remix)",
+            "artists": [
+              "Levn Music"
+            ]
+          },
+          {
+            "rank": 25,
+            "title": "读心术（束一个马尾束起所有伤悲）",
+            "artists": [
+              "卓文萱"
+            ]
+          },
+          {
+            "rank": 26,
+            "title": "爱要拐几个弯才来",
+            "artists": [
+              "王齐语"
+            ]
+          },
+          {
+            "rank": 27,
+            "title": "也不是谁的错",
+            "artists": [
+              "新海鹅乐队"
+            ]
+          },
+          {
+            "rank": 28,
+            "title": "here with me (Tove Ball Remix)",
+            "artists": [
+              "Tove Ball"
+            ]
+          },
+          {
+            "rank": 29,
+            "title": "光头强小曲 (DJ版)",
+            "artists": [
+              "Fkll"
+            ]
+          },
+          {
+            "rank": 30,
+            "title": "假心话",
+            "artists": [
+              "M3mo"
+            ]
+          },
+          {
+            "rank": 31,
+            "title": "只愿与你长相守",
+            "artists": [
+              "空白格"
+            ]
+          },
+          {
+            "rank": 32,
+            "title": "你很哇塞(女神节版)",
+            "artists": [
+              "夏梓薰"
+            ]
+          },
+          {
+            "rank": 33,
+            "title": "Scared 2 be lonely beat（当真爱降临）（剪辑版）",
+            "artists": [
+              "Yn1jasper"
+            ]
+          },
+          {
+            "rank": 34,
+            "title": "幸福降临（剪辑版）",
+            "artists": [
+              "刘星宇"
+            ]
+          },
+          {
+            "rank": 35,
+            "title": "想看你笑想和你闹",
+            "artists": [
+              "熊志朝"
+            ]
+          },
+          {
+            "rank": 36,
+            "title": "天下第一好",
+            "artists": [
+              "李小眼"
+            ]
+          },
+          {
+            "rank": 37,
+            "title": "第一天（R&B律动版）（Cover 孙燕姿）（剪辑版）",
+            "artists": [
+              "时弦Sienn"
+            ]
+          },
+          {
+            "rank": 38,
+            "title": "Memories",
+            "artists": [
+              "VodKe/Klinn"
+            ]
+          },
+          {
+            "rank": 39,
+            "title": "比比拉布 我的刀盾",
+            "artists": [
+              "阿吉野马"
+            ]
+          },
+          {
+            "rank": 40,
+            "title": "一切都在变好（生命力BGM）",
+            "artists": [
+              "Martins Garix"
+            ]
+          },
+          {
+            "rank": 41,
+            "title": "删照片 (你删了我的照片 也删了我的微信)",
+            "artists": [
+              "李承翰（C$H）/ ND姜兆轩"
+            ]
+          },
+          {
+            "rank": 42,
+            "title": "Heroes 3",
+            "artists": [
+              "VZEUS"
+            ]
+          },
+          {
+            "rank": 43,
+            "title": "左转灯 (1000 Times+1)",
+            "artists": [
+              "派偉俊/mac ova sea"
+            ]
+          },
+          {
+            "rank": 44,
+            "title": "你知道天空有多藍",
+            "artists": [
+              "椅子樂團"
+            ]
+          },
+          {
+            "rank": 45,
+            "title": "鼠牛功夫高",
+            "artists": [
+              "DJ小念"
+            ]
+          },
+          {
+            "rank": 46,
+            "title": "太聪明R&B版（剪辑版）",
+            "artists": [
+              "Dave"
+            ]
+          },
+          {
+            "rank": 47,
+            "title": "ぎのようなときめき（兔子般的心动） 変速 ver.（剪辑版）",
+            "artists": [
+              "鱼饼吃橘子"
+            ]
+          },
+          {
+            "rank": 48,
+            "title": "他只是经过",
+            "artists": [
+              "h3R3/高旭"
+            ]
+          },
+          {
+            "rank": 49,
+            "title": "雨过后的风景（某年某月某个星期几）",
+            "artists": [
+              "dizzydizzo蔡诗芸"
+            ]
+          },
+          {
+            "rank": 50,
+            "title": "咏春（副歌）",
+            "artists": [
+              "梨香JZH & 口古口古"
+            ]
+          },
+          {
+            "rank": 51,
+            "title": "雨日思绪（雨の日の想い）（剪辑版2）",
+            "artists": [
+              "鱼饼吃橘子"
+            ]
+          },
+          {
+            "rank": 52,
+            "title": "我欲成冰再也无退路（剪辑版）",
+            "artists": [
+              "迷雾里的幻境"
+            ]
+          },
+          {
+            "rank": 53,
+            "title": "4 AM Humming",
+            "artists": [
+              "WI:ZY"
+            ]
+          },
+          {
+            "rank": 54,
+            "title": "够爱 (R&B版)（Cover 东城卫）（剪辑版）",
+            "artists": [
+              "大头钉"
+            ]
+          },
+          {
+            "rank": 55,
+            "title": "远去的列车",
+            "artists": [
+              "四熹丸子"
+            ]
+          },
+          {
+            "rank": 56,
+            "title": "无尽幸福",
+            "artists": [
+              "凌晨一点的莱茵猫 & 二乘"
+            ]
+          },
+          {
+            "rank": 57,
+            "title": "りんごなんてつまらなくないもん！（苹果才不无聊呢！）",
+            "artists": [
+              "鱼饼吃橘子"
+            ]
+          },
+          {
+            "rank": 58,
+            "title": "我就爱这乱七八糟的生活",
+            "artists": [
+              "2menG"
+            ]
+          },
+          {
+            "rank": 59,
+            "title": "Autumn Leaf",
+            "artists": [
+              "RePlus (リプラス)"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "抖音音乐飙升榜",
+        "url": "https://xingyuan.beer/board/douyin/douyin-music-rise",
+        "captured_at": "2026-12-06T01:05:04+08:00",
+        "released_at": "2026-12-04",
+        "tracks": [
+          {
+            "rank": 1,
+            "title": "谁会问我累不累（剪辑版5）",
+            "artists": [
+              "于洋"
+            ]
+          },
+          {
+            "rank": 2,
+            "title": "Falling again （剪辑版）",
+            "artists": [
+              "Lunak"
+            ]
+          },
+          {
+            "rank": 3,
+            "title": "加绒摇",
+            "artists": [
+              "罗一刻"
+            ]
+          },
+          {
+            "rank": 4,
+            "title": "妹似青山一枝梅（剪辑版2）",
+            "artists": [
+              "小田儿"
+            ]
+          },
+          {
+            "rank": 5,
+            "title": "九万字（我爱你苍凉双眼留有余温）",
+            "artists": [
+              "张靓颖"
+            ]
+          },
+          {
+            "rank": 6,
+            "title": "Echo of You（剪辑版）",
+            "artists": [
+              "蓝爵醺调"
+            ]
+          },
+          {
+            "rank": 7,
+            "title": "笑一笑没烦恼（副歌）",
+            "artists": [
+              "小琢"
+            ]
+          },
+          {
+            "rank": 8,
+            "title": "亲爱的你啊（徐远书剪辑版）",
+            "artists": [
+              "徐远书"
+            ]
+          },
+          {
+            "rank": 9,
+            "title": "对自己好点吧（剪辑版2）",
+            "artists": [
+              "导航哥"
+            ]
+          },
+          {
+            "rank": 10,
+            "title": "想自由(人和人的沟通)_王安宇版",
+            "artists": [
+              "王安宇"
+            ]
+          },
+          {
+            "rank": 11,
+            "title": "爱河（如果晚霞绕过火车）",
+            "artists": [
+              "ZaZaZsu"
+            ]
+          },
+          {
+            "rank": 12,
+            "title": "带你看看花花草草（剪辑版）",
+            "artists": [
+              "罗美丽"
+            ]
+          },
+          {
+            "rank": 13,
+            "title": "Deadman",
+            "artists": [
+              "蔡徐坤"
+            ]
+          },
+          {
+            "rank": 14,
+            "title": "大山深处风景美（DJ版）（主歌）",
+            "artists": [
+              "晓晓"
+            ]
+          },
+          {
+            "rank": 15,
+            "title": "Got lt 5 (PHONK终章)",
+            "artists": [
+              "MKMS"
+            ]
+          },
+          {
+            "rank": 16,
+            "title": "健康永远是第一（Live合唱版）（副歌）",
+            "artists": [
+              "姜雨涵"
+            ]
+          },
+          {
+            "rank": 17,
+            "title": "You Make Me Smile（主歌）",
+            "artists": [
+              "A.I.微雨"
+            ]
+          },
+          {
+            "rank": 18,
+            "title": "Chrome Reflections",
+            "artists": [
+              "Slip n' Sly"
+            ]
+          },
+          {
+            "rank": 19,
+            "title": "蹦蹦跳跳(跟我一起蹦蹦跳跳)",
+            "artists": [
+              "李昕融/付佳钰"
+            ]
+          },
+          {
+            "rank": 20,
+            "title": "空荡的酒杯（丫蛋版）",
+            "artists": [
+              "丫蛋"
+            ]
+          },
+          {
+            "rank": 21,
+            "title": "月亮照山川（DJ默涵片段）",
+            "artists": [
+              "窝窝"
+            ]
+          },
+          {
+            "rank": 22,
+            "title": "sweetie girl",
+            "artists": [
+              "Luv8z"
+            ]
+          },
+          {
+            "rank": 23,
+            "title": "卡农 in Love（片段）",
+            "artists": [
+              "蔡佩轩"
+            ]
+          },
+          {
+            "rank": 24,
+            "title": "小手拉大手（神兔小P版）（剪辑版）",
+            "artists": [
+              "神兔小P"
+            ]
+          },
+          {
+            "rank": 25,
+            "title": "第一天(清新版)",
+            "artists": [
+              "猪猪"
+            ]
+          },
+          {
+            "rank": 26,
+            "title": "Strawberry Cream （剪辑版）",
+            "artists": [
+              "Lunak"
+            ]
+          },
+          {
+            "rank": 27,
+            "title": "想自由(为将来的难测)_王安宇版",
+            "artists": [
+              "王安宇"
+            ]
+          },
+          {
+            "rank": 28,
+            "title": "负心的你",
+            "artists": [
+              "柳欢欢"
+            ]
+          },
+          {
+            "rank": 29,
+            "title": "向前冲吧（向前出发）",
+            "artists": [
+              "蒋敦豪"
+            ]
+          },
+          {
+            "rank": 30,
+            "title": "九万字（剪辑版）",
+            "artists": [
+              "张靓颖 刘宇宁"
+            ]
+          },
+          {
+            "rank": 31,
+            "title": "好想见你一面1.2x",
+            "artists": [
+              "宁治国"
+            ]
+          },
+          {
+            "rank": 32,
+            "title": "Minimal love（剪辑版）",
+            "artists": [
+              "陈言知"
+            ]
+          },
+          {
+            "rank": 33,
+            "title": "Hours（氛围版）",
+            "artists": [
+              "DLSS"
+            ]
+          },
+          {
+            "rank": 34,
+            "title": "心情好比什么都好（DJ梦东版）（副歌2）",
+            "artists": [
+              "小琢"
+            ]
+          },
+          {
+            "rank": 35,
+            "title": "零距离的思念（剪辑版）",
+            "artists": [
+              "TINY7"
+            ]
+          },
+          {
+            "rank": 36,
+            "title": "预报失灵（甜舞版）",
+            "artists": [
+              "蒋孜怡"
+            ]
+          },
+          {
+            "rank": 37,
+            "title": "Kiss Kiss 莎莎（1.2剪辑版）",
+            "artists": [
+              "ANGELA"
+            ]
+          },
+          {
+            "rank": 38,
+            "title": "你如少年拉满弓（副歌）",
+            "artists": [
+              "鱼精"
+            ]
+          },
+          {
+            "rank": 39,
+            "title": "深深（DJ版副歌）",
+            "artists": [
+              "阿梨粤"
+            ]
+          },
+          {
+            "rank": 40,
+            "title": "尝过人世七分苦（热播版）",
+            "artists": [
+              "质变"
+            ]
+          },
+          {
+            "rank": 41,
+            "title": "Run",
+            "artists": [
+              "CAISEN"
+            ]
+          },
+          {
+            "rank": 42,
+            "title": "大山（剪辑版）",
+            "artists": [
+              "王睿卓"
+            ]
+          },
+          {
+            "rank": 43,
+            "title": "城北的花（架子鼓版）",
+            "artists": [
+              "王宇宙Leto/乔浚丞"
+            ]
+          },
+          {
+            "rank": 44,
+            "title": "100%晴天（百分百晴天）（剪辑版）",
+            "artists": [
+              "DOS BeatSpace"
+            ]
+          },
+          {
+            "rank": 45,
+            "title": "FATAL IT",
+            "artists": [
+              "Jamvana"
+            ]
+          },
+          {
+            "rank": 46,
+            "title": "亲爱的你啊（架子鼓版）",
+            "artists": [
+              "任素汐"
+            ]
+          },
+          {
+            "rank": 47,
+            "title": "吹吹风（片段）",
+            "artists": [
+              "鹿晗"
+            ]
+          },
+          {
+            "rank": 48,
+            "title": "笛韵山谷（国风纯音乐）（剪辑版4）",
+            "artists": [
+              "刘宗胜"
+            ]
+          },
+          {
+            "rank": 49,
+            "title": "一花一草一风景",
+            "artists": [
+              "罗美丽"
+            ]
+          },
+          {
+            "rank": 50,
+            "title": "风铃",
+            "artists": [
+              "Wwk"
+            ]
+          },
+          {
+            "rank": 51,
+            "title": "姬芽摇",
+            "artists": [
+              "罗一刻"
+            ]
+          },
+          {
+            "rank": 52,
+            "title": "Turbo（PHONK)（剪辑版）",
+            "artists": [
+              "Tamboss"
+            ]
+          },
+          {
+            "rank": 53,
+            "title": "那些喊给天空的（氛围版）",
+            "artists": [
+              "黄子弘凡"
+            ]
+          },
+          {
+            "rank": 54,
+            "title": "Deadman（剪辑版1）",
+            "artists": [
+              "蔡徐坤"
+            ]
+          },
+          {
+            "rank": 55,
+            "title": "累了就抱抱自己 （剪辑版）",
+            "artists": [
+              "善善²²³"
+            ]
+          },
+          {
+            "rank": 56,
+            "title": "好好把生活享受（主歌）",
+            "artists": [
+              "小琢"
+            ]
+          },
+          {
+            "rank": 57,
+            "title": "西厢寻他（0.8x）片段",
+            "artists": [
+              "slow_77"
+            ]
+          },
+          {
+            "rank": 58,
+            "title": "我的菜园生活(Dj翊轩版)",
+            "artists": [
+              "金莎莎"
+            ]
+          },
+          {
+            "rank": 59,
+            "title": "海浪、海鸥与你",
+            "artists": [
+              "AnRain安林"
+            ]
+          },
+          {
+            "rank": 60,
+            "title": "Used To（剪辑版）",
+            "artists": [
+              "Ray Saetta"
+            ]
+          },
+          {
+            "rank": 61,
+            "title": "恋夏（副歌）",
+            "artists": [
+              "雪球"
+            ]
+          },
+          {
+            "rank": 62,
+            "title": "我的菜园生活(Dj翊轩版)（副歌）",
+            "artists": [
+              "金莎莎"
+            ]
+          },
+          {
+            "rank": 63,
+            "title": "我想出去转一圈（剪辑版2）",
+            "artists": [
+              "伊然 & 晓东"
+            ]
+          },
+          {
+            "rank": 64,
+            "title": "在这首歌里陷入爱河",
+            "artists": [
+              "Newave.7"
+            ]
+          },
+          {
+            "rank": 65,
+            "title": "千万次想象（若能再相爱一场）",
+            "artists": [
+              "张杰"
+            ]
+          },
+          {
+            "rank": 66,
+            "title": "又活了一天（花花正式DJ版）",
+            "artists": [
+              "庄东茹（豆芽鱼）"
+            ]
+          },
+          {
+            "rank": 67,
+            "title": "Black（剪辑版）",
+            "artists": [
+              "E27XG_"
+            ]
+          },
+          {
+            "rank": 68,
+            "title": "淡水悠悠（剪辑版）",
+            "artists": [
+              "IngsY"
+            ]
+          },
+          {
+            "rank": 69,
+            "title": "Fall In Love At Dusk（Inst.)（剪辑版）",
+            "artists": [
+              "灵魂配乐师"
+            ]
+          },
+          {
+            "rank": 70,
+            "title": "我站在烈烈风中",
+            "artists": [
+              "M爷"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "汽水热歌榜",
+        "url": "https://xingyuan.beer/board/qishui/qishui-hot",
+        "captured_at": "2026-12-06T01:05:04+08:00",
+        "released_at": "2026-12-03T16:00:00+08:00",
+        "tracks": [
+          {
+            "rank": 1,
+            "title": "天龙八部之宿敌",
+            "artists": [
+              "许嵩"
+            ]
+          },
+          {
+            "rank": 2,
+            "title": "慌啥子嘛（赵本山版）（网剧《走马上任》推广曲）",
+            "artists": [
+              "赵本山"
+            ]
+          },
+          {
+            "rank": 3,
+            "title": "Call your name",
+            "artists": [
+              "小米儿"
+            ]
+          },
+          {
+            "rank": 4,
+            "title": "我好像在哪见过你",
+            "artists": [
+              "薛之谦"
+            ]
+          },
+          {
+            "rank": 5,
+            "title": "演员",
+            "artists": [
+              "薛之谦"
+            ]
+          },
+          {
+            "rank": 6,
+            "title": "我不难过",
+            "artists": [
+              "孙燕姿"
+            ]
+          },
+          {
+            "rank": 7,
+            "title": "慢冷",
+            "artists": [
+              "李荣浩"
+            ]
+          },
+          {
+            "rank": 8,
+            "title": "红色高跟鞋",
+            "artists": [
+              "蔡健雅"
+            ]
+          },
+          {
+            "rank": 9,
+            "title": "时过境迁",
+            "artists": [
+              "苏艺馨Chency"
+            ]
+          },
+          {
+            "rank": 10,
+            "title": "茉茉",
+            "artists": [
+              "Nzwin黄跃成"
+            ]
+          },
+          {
+            "rank": 11,
+            "title": "偏爱",
+            "artists": [
+              "张芸京"
+            ]
+          },
+          {
+            "rank": 12,
+            "title": "哪里都是你",
+            "artists": [
+              "队长"
+            ]
+          },
+          {
+            "rank": 13,
+            "title": "心墙",
+            "artists": [
+              "郭静"
+            ]
+          },
+          {
+            "rank": 14,
+            "title": "Always Online",
+            "artists": [
+              "林俊杰"
+            ]
+          },
+          {
+            "rank": 15,
+            "title": "我怀念的",
+            "artists": [
+              "孙燕姿"
+            ]
+          },
+          {
+            "rank": 16,
+            "title": "你不该权衡利弊",
+            "artists": [
+              "Popsicle"
+            ]
+          },
+          {
+            "rank": 17,
+            "title": "雪下的时候",
+            "artists": [
+              "乔佳旭"
+            ]
+          },
+          {
+            "rank": 18,
+            "title": "恋人",
+            "artists": [
+              "李荣浩"
+            ]
+          },
+          {
+            "rank": 19,
+            "title": "연애의 조건 (Love Options)",
+            "artists": [
+              "BESTie"
+            ]
+          },
+          {
+            "rank": 20,
+            "title": "小半",
+            "artists": [
+              "陈粒"
+            ]
+          },
+          {
+            "rank": 21,
+            "title": "我好想你",
+            "artists": [
+              "苏打绿"
+            ]
+          },
+          {
+            "rank": 22,
+            "title": "可不可以",
+            "artists": [
+              "张紫豪"
+            ]
+          },
+          {
+            "rank": 23,
+            "title": "雨过后的风景",
+            "artists": [
+              "Dizzy Dizzo (蔡诗芸)"
+            ]
+          },
+          {
+            "rank": 24,
+            "title": "天外来物",
+            "artists": [
+              "薛之谦"
+            ]
+          },
+          {
+            "rank": 25,
+            "title": "遗失的心跳",
+            "artists": [
+              "萧亚轩"
+            ]
+          },
+          {
+            "rank": 26,
+            "title": "情歌",
+            "artists": [
+              "梁静茹"
+            ]
+          },
+          {
+            "rank": 27,
+            "title": "失眠",
+            "artists": [
+              "Suki刘舒妤"
+            ]
+          },
+          {
+            "rank": 28,
+            "title": "雨爱",
+            "artists": [
+              "杨丞琳"
+            ]
+          },
+          {
+            "rank": 29,
+            "title": "甲乙丙丁（你我怎么两清）",
+            "artists": [
+              "李佳薇"
+            ]
+          },
+          {
+            "rank": 30,
+            "title": "开始懂了",
+            "artists": [
+              "孙燕姿"
+            ]
+          },
+          {
+            "rank": 31,
+            "title": "小跳蛙",
+            "artists": [
+              "青蛙乐队"
+            ]
+          },
+          {
+            "rank": 32,
+            "title": "幻听",
+            "artists": [
+              "许嵩"
+            ]
+          },
+          {
+            "rank": 33,
+            "title": "海阔天空",
+            "artists": [
+              "Beyond"
+            ]
+          },
+          {
+            "rank": 34,
+            "title": "第57次取消发送",
+            "artists": [
+              "陆绮菲（菲菲公主）"
+            ]
+          },
+          {
+            "rank": 35,
+            "title": "特别的人",
+            "artists": [
+              "方大同"
+            ]
+          },
+          {
+            "rank": 36,
+            "title": "那年我十八(白老仙)",
+            "artists": [
+              "白老仙"
+            ]
+          },
+          {
+            "rank": 37,
+            "title": "烂奇迹(不小心惹了上帝)",
+            "artists": [
+              "杨羊烊"
+            ]
+          },
+          {
+            "rank": 38,
+            "title": "Letting Go",
+            "artists": [
+              "蔡健雅"
+            ]
+          },
+          {
+            "rank": 39,
+            "title": "指纹",
+            "artists": [
+              "杜宣达"
+            ]
+          },
+          {
+            "rank": 40,
+            "title": "我们俩",
+            "artists": [
+              "郭顶"
+            ]
+          },
+          {
+            "rank": 41,
+            "title": "唯一",
+            "artists": [
+              "G.E.M. 邓紫棋"
+            ]
+          },
+          {
+            "rank": 42,
+            "title": "瞬",
+            "artists": [
+              "郑润泽"
+            ]
+          },
+          {
+            "rank": 43,
+            "title": "其实",
+            "artists": [
+              "薛之谦"
+            ]
+          },
+          {
+            "rank": 44,
+            "title": "慢慢离开你",
+            "artists": [
+              "金润吉"
+            ]
+          },
+          {
+            "rank": 45,
+            "title": "风吹过",
+            "artists": [
+              "张玮"
+            ]
+          },
+          {
+            "rank": 46,
+            "title": "勇气",
+            "artists": [
+              "梁静茹"
+            ]
+          },
+          {
+            "rank": 47,
+            "title": "盛夏的果实",
+            "artists": [
+              "莫文蔚"
+            ]
+          },
+          {
+            "rank": 48,
+            "title": "碎碎念",
+            "artists": [
+              "队长"
+            ]
+          },
+          {
+            "rank": 49,
+            "title": "戒烟",
+            "artists": [
+              "李荣浩"
+            ]
+          },
+          {
+            "rank": 50,
+            "title": "最佳损友",
+            "artists": [
+              "陈奕迅"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "汽水新歌榜",
+        "url": "https://xingyuan.beer/board/qishui/qishui-new",
+        "captured_at": "2026-12-06T01:05:04+08:00",
+        "released_at": "2026-12-03T16:00:00+08:00",
+        "tracks": [
+          {
+            "rank": 1,
+            "title": "慌啥子嘛（赵本山版）（网剧《走马上任》推广曲）",
+            "artists": [
+              "赵本山"
+            ]
+          },
+          {
+            "rank": 2,
+            "title": "LET GO",
+            "artists": [
+              "王一博"
+            ]
+          },
+          {
+            "rank": 3,
+            "title": "越走越远",
+            "artists": [
+              "卓沅"
+            ]
+          },
+          {
+            "rank": 4,
+            "title": "那年我十八(白老仙)",
+            "artists": [
+              "白老仙"
+            ]
+          },
+          {
+            "rank": 5,
+            "title": "喂养回忆",
+            "artists": [
+              "井迪"
+            ]
+          },
+          {
+            "rank": 6,
+            "title": "烂奇迹(不小心惹了上帝)",
+            "artists": [
+              "杨羊烊"
+            ]
+          },
+          {
+            "rank": 7,
+            "title": "One Step",
+            "artists": [
+              "卓沅"
+            ]
+          },
+          {
+            "rank": 8,
+            "title": "造访人间",
+            "artists": [
+              "黄龄",
+              "Even",
+              "T.火火",
+              "听潮阁,锐霖",
+              "西瓜",
+              "听潮阁,嘎嘎",
+              "听潮阁"
+            ]
+          },
+          {
+            "rank": 9,
+            "title": "浪人琵琶（我的思念似六月里的小雨）",
+            "artists": [
+              "奶酪ovo"
+            ]
+          },
+          {
+            "rank": 10,
+            "title": "白日梦醒",
+            "artists": [
+              "周太初"
+            ]
+          },
+          {
+            "rank": 11,
+            "title": "慌啥子嘛",
+            "artists": [
+              "霞二姨"
+            ]
+          },
+          {
+            "rank": 12,
+            "title": "Call Your Name",
+            "artists": [
+              "Reue"
+            ]
+          },
+          {
+            "rank": 13,
+            "title": "怎么能不慌",
+            "artists": [
+              "慕安"
+            ]
+          },
+          {
+            "rank": 14,
+            "title": "hey oh",
+            "artists": [
+              "叶慕枝"
+            ]
+          },
+          {
+            "rank": 15,
+            "title": "我的心早已被你宠坏",
+            "artists": [
+              "Love2U"
+            ]
+          },
+          {
+            "rank": 16,
+            "title": "牡丹亭(大梦醒 泪纵横)",
+            "artists": [
+              "孤寂诗人"
+            ]
+          },
+          {
+            "rank": 17,
+            "title": "山外山(我想去山外的山看看)",
+            "artists": [
+              "疏疏呀"
+            ]
+          },
+          {
+            "rank": 18,
+            "title": "你猜",
+            "artists": [
+              "刘回"
+            ]
+          },
+          {
+            "rank": 19,
+            "title": "惜别的海岸",
+            "artists": [
+              "情微"
+            ]
+          },
+          {
+            "rank": 20,
+            "title": "窗外的泪光（窗外照着我的月亮）",
+            "artists": [
+              "未冰释"
+            ]
+          },
+          {
+            "rank": 21,
+            "title": "你答应我的事(件件没着落)",
+            "artists": [
+              "大头针Scream"
+            ]
+          },
+          {
+            "rank": 22,
+            "title": "山外山(我想去山外的山看看)",
+            "artists": [
+              "月色倾城"
+            ]
+          },
+          {
+            "rank": 23,
+            "title": "你又来我梦里说爱我",
+            "artists": [
+              "慕疏禾"
+            ]
+          },
+          {
+            "rank": 24,
+            "title": "烂奇迹(慢摇版)",
+            "artists": [
+              "杨羊烊"
+            ]
+          },
+          {
+            "rank": 25,
+            "title": "也曾横刀向天笑（热门遗憾版）",
+            "artists": [
+              "Bzood"
+            ]
+          },
+          {
+            "rank": 26,
+            "title": "大雨瓦解我的思念",
+            "artists": [
+              "月野",
+              "倪桑桑"
+            ]
+          },
+          {
+            "rank": 27,
+            "title": "窗外的月亮",
+            "artists": [
+              "子川"
+            ]
+          },
+          {
+            "rank": 28,
+            "title": "该怎么写我",
+            "artists": [
+              "沈才华"
+            ]
+          },
+          {
+            "rank": 29,
+            "title": "Sweet but Psycho Deep",
+            "artists": [
+              "4hhhi"
+            ]
+          },
+          {
+            "rank": 30,
+            "title": "公路情书",
+            "artists": [
+              "午夜调频"
+            ]
+          },
+          {
+            "rank": 31,
+            "title": "千万不要对妈妈发火",
+            "artists": [
+              "霞二姨"
+            ]
+          },
+          {
+            "rank": 32,
+            "title": "你说那时我们太幼稚",
+            "artists": [
+              "林景寻"
+            ]
+          },
+          {
+            "rank": 33,
+            "title": "你说你爱我却又狠狠伤害我（想你的话我再没有说）",
+            "artists": [
+              "萧然"
+            ]
+          },
+          {
+            "rank": 34,
+            "title": "你的浅笑",
+            "artists": [
+              "晚风纯音"
+            ]
+          },
+          {
+            "rank": 35,
+            "title": "我一直在你身旁",
+            "artists": [
+              "扎西尕尔"
+            ]
+          },
+          {
+            "rank": 36,
+            "title": "偏偏喜欢你(旧日情如醉)",
+            "artists": [
+              "黄靖轩"
+            ]
+          },
+          {
+            "rank": 37,
+            "title": "你看你看月亮的脸(重鼓版)",
+            "artists": [
+              "DJ阿超"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "QQ 音乐抖音热歌榜",
+        "url": "https://y.qq.com/n/ryqq_v2/toplist/60",
+        "captured_at": "2026-12-06T01:10:42.856604+08:00",
+        "released_at": "2026-12-03",
+        "tracks": [
+          {
+            "rank": 1,
+            "title": "发如雪",
+            "artists": [
+              "周杰伦"
+            ]
+          },
+          {
+            "rank": 2,
+            "title": "传奇",
+            "artists": [
+              "李健"
+            ]
+          },
+          {
+            "rank": 3,
+            "title": "一眼万年",
+            "artists": [
+              "林俊杰"
+            ]
+          },
+          {
+            "rank": 4,
+            "title": "趁早",
+            "artists": [
+              "张惠妹"
+            ]
+          },
+          {
+            "rank": 5,
+            "title": "天龙八部之宿敌",
+            "artists": [
+              "许嵩"
+            ]
+          },
+          {
+            "rank": 6,
+            "title": "愿与愁",
+            "artists": [
+              "林俊杰"
+            ]
+          },
+          {
+            "rank": 7,
+            "title": "晴天",
+            "artists": [
+              "周杰伦"
+            ]
+          },
+          {
+            "rank": 8,
+            "title": "春娇与志明",
+            "artists": [
+              "街道办GDC",
+              "欧阳耀莹"
+            ]
+          },
+          {
+            "rank": 9,
+            "title": "Always Online",
+            "artists": [
+              "林俊杰"
+            ]
+          },
+          {
+            "rank": 10,
+            "title": "十二月的奇迹 (Miracles in December) (Chinese Ver.)",
+            "artists": [
+              "EXO (엑소)"
+            ]
+          },
+          {
+            "rank": 11,
+            "title": "我好像在哪见过你",
+            "artists": [
+              "薛之谦"
+            ]
+          },
+          {
+            "rank": 12,
+            "title": "夜曲",
+            "artists": [
+              "周杰伦"
+            ]
+          },
+          {
+            "rank": 13,
+            "title": "红尘客栈",
+            "artists": [
+              "周杰伦"
+            ]
+          },
+          {
+            "rank": 14,
+            "title": "恋人",
+            "artists": [
+              "李荣浩"
+            ]
+          },
+          {
+            "rank": 15,
+            "title": "我怀念的",
+            "artists": [
+              "孙燕姿"
+            ]
+          },
+          {
+            "rank": 16,
+            "title": "开始懂了",
+            "artists": [
+              "孙燕姿"
+            ]
+          },
+          {
+            "rank": 17,
+            "title": "关键词",
+            "artists": [
+              "林俊杰"
+            ]
+          },
+          {
+            "rank": 18,
+            "title": "出现又离开 (Live)",
+            "artists": [
+              "梁博"
+            ]
+          },
+          {
+            "rank": 19,
+            "title": "情歌",
+            "artists": [
+              "梁静茹"
+            ]
+          },
+          {
+            "rank": 20,
+            "title": "雨爱",
+            "artists": [
+              "杨丞琳"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "网易云热歌榜",
+        "url": "https://xingyuan.beer/board/netease/netease-hot",
+        "captured_at": "2026-12-06T01:05:04+08:00",
+        "released_at": "",
+        "tracks": [
+          {
+            "rank": 1,
+            "title": "海屿你",
+            "artists": [
+              "马也_Crabbit"
+            ]
+          },
+          {
+            "rank": 2,
+            "title": "我不难过",
+            "artists": [
+              "孙燕姿"
+            ]
+          },
+          {
+            "rank": 3,
+            "title": "两 难",
+            "artists": [
+              "加木"
+            ]
+          },
+          {
+            "rank": 4,
+            "title": "99",
+            "artists": [
+              "TizzyT"
+            ]
+          },
+          {
+            "rank": 5,
+            "title": "天龙八部之宿敌",
+            "artists": [
+              "许嵩"
+            ]
+          },
+          {
+            "rank": 6,
+            "title": "九张机",
+            "artists": [
+              "叶炫清"
+            ]
+          },
+          {
+            "rank": 7,
+            "title": "愿与愁",
+            "artists": [
+              "林俊杰"
+            ]
+          },
+          {
+            "rank": 8,
+            "title": "降温",
+            "artists": [
+              "Zzh"
+            ]
+          },
+          {
+            "rank": 9,
+            "title": "恋人",
+            "artists": [
+              "李荣浩"
+            ]
+          },
+          {
+            "rank": 10,
+            "title": "茉茉",
+            "artists": [
+              "Nzwin 黄跃成"
+            ]
+          },
+          {
+            "rank": 11,
+            "title": "罗生门（Follow）",
+            "artists": [
+              "梨冻紧",
+              "Wiz_H张子豪"
+            ]
+          },
+          {
+            "rank": 12,
+            "title": "연애의 조건 (LOVE OPTIONS)",
+            "artists": [
+              "BESTie"
+            ]
+          },
+          {
+            "rank": 13,
+            "title": "玻璃",
+            "artists": [
+              "Gareth.T"
+            ]
+          },
+          {
+            "rank": 14,
+            "title": "如果呢",
+            "artists": [
+              "郑润泽"
+            ]
+          },
+          {
+            "rank": 15,
+            "title": "还是会想你",
+            "artists": [
+              "林达浪",
+              "h3R3"
+            ]
+          },
+          {
+            "rank": 16,
+            "title": "time machine (feat. aren park)",
+            "artists": [
+              "mj apanay",
+              "aren park"
+            ]
+          },
+          {
+            "rank": 17,
+            "title": "甲乙丙丁 (你我怎么两清)",
+            "artists": [
+              "李佳薇"
+            ]
+          },
+          {
+            "rank": 18,
+            "title": "于是",
+            "artists": [
+              "郑润泽"
+            ]
+          },
+          {
+            "rank": 19,
+            "title": "左转灯 (1000 Times +1)",
+            "artists": [
+              "派伟俊",
+              "mac ova seas"
+            ]
+          },
+          {
+            "rank": 20,
+            "title": "成全",
+            "artists": [
+              "江辰"
+            ]
+          },
+          {
+            "rank": 21,
+            "title": "我怀念的",
+            "artists": [
+              "孙燕姿"
+            ]
+          },
+          {
+            "rank": 22,
+            "title": "一半一半",
+            "artists": [
+              "Top Barry",
+              "INDEcompany"
+            ]
+          },
+          {
+            "rank": 23,
+            "title": "红",
+            "artists": [
+              "罗言"
+            ]
+          },
+          {
+            "rank": 24,
+            "title": "明知故犯",
+            "artists": [
+              "Max李玄"
+            ]
+          },
+          {
+            "rank": 25,
+            "title": "雨过后的风景",
+            "artists": [
+              "Dizzy Dizzo (蔡诗芸)"
+            ]
+          },
+          {
+            "rank": 26,
+            "title": "忘不掉的你",
+            "artists": [
+              "h3R3"
+            ]
+          },
+          {
+            "rank": 27,
+            "title": "我好想你 (苏打绿版)",
+            "artists": [
+              "苏打绿"
+            ]
+          },
+          {
+            "rank": 28,
+            "title": "碎碎念",
+            "artists": [
+              "队长"
+            ]
+          },
+          {
+            "rank": 29,
+            "title": "失眠",
+            "artists": [
+              "Suki刘舒妤"
+            ]
+          },
+          {
+            "rank": 30,
+            "title": "冬天又来临",
+            "artists": [
+              "罗言"
+            ]
+          },
+          {
+            "rank": 31,
+            "title": "颜色",
+            "artists": [
+              "Gareth.T"
+            ]
+          },
+          {
+            "rank": 32,
+            "title": "嗜好",
+            "artists": [
+              "颜人中"
+            ]
+          },
+          {
+            "rank": 33,
+            "title": "遐想",
+            "artists": [
+              "郑润泽"
+            ]
+          },
+          {
+            "rank": 34,
+            "title": "特别的人",
+            "artists": [
+              "方大同"
+            ]
+          },
+          {
+            "rank": 35,
+            "title": "把回忆拼好给你",
+            "artists": [
+              "王贰浪"
+            ]
+          },
+          {
+            "rank": 36,
+            "title": "Hong Kong (feat. 王菲季候风)",
+            "artists": [
+              "The Weeknd"
+            ]
+          },
+          {
+            "rank": 37,
+            "title": "小半",
+            "artists": [
+              "陈粒"
+            ]
+          },
+          {
+            "rank": 38,
+            "title": "哪里都是你",
+            "artists": [
+              "队长"
+            ]
+          },
+          {
+            "rank": 39,
+            "title": "唯一",
+            "artists": [
+              "G.E.M.邓紫棋"
+            ]
+          },
+          {
+            "rank": 40,
+            "title": "晚安",
+            "artists": [
+              "颜人中"
+            ]
+          },
+          {
+            "rank": 41,
+            "title": "予你",
+            "artists": [
+              "队长"
+            ]
+          },
+          {
+            "rank": 42,
+            "title": "幻听",
+            "artists": [
+              "许嵩"
+            ]
+          },
+          {
+            "rank": 43,
+            "title": "我只能离开",
+            "artists": [
+              "颜人中"
+            ]
+          },
+          {
+            "rank": 44,
+            "title": "苦茶子",
+            "artists": [
+              "Starling8",
+              "DRODUMANA",
+              "FIVESTAR"
+            ]
+          },
+          {
+            "rank": 45,
+            "title": "开始懂了",
+            "artists": [
+              "孙燕姿"
+            ]
+          },
+          {
+            "rank": 46,
+            "title": "出现又离开 (Live)",
+            "artists": [
+              "梁博"
+            ]
+          },
+          {
+            "rank": 47,
+            "title": "雨爱",
+            "artists": [
+              "杨丞琳"
+            ]
+          },
+          {
+            "rank": 48,
+            "title": "Call your name <Gv>",
+            "artists": [
+              "澤野弘之",
+              "R!N/Gemie"
+            ]
+          },
+          {
+            "rank": 49,
+            "title": "再等冬天(Memories)",
+            "artists": [
+              "h3R3"
+            ]
+          },
+          {
+            "rank": 50,
+            "title": "心动一半",
+            "artists": [
+              "Gareth.T"
+            ]
+          },
+          {
+            "rank": 51,
+            "title": "Always Online",
+            "artists": [
+              "林俊杰"
+            ]
+          },
+          {
+            "rank": 52,
+            "title": "红色高跟鞋",
+            "artists": [
+              "蔡健雅"
+            ]
+          },
+          {
+            "rank": 53,
+            "title": "浆果",
+            "artists": [
+              "TINY7"
+            ]
+          },
+          {
+            "rank": 54,
+            "title": "Star Crossing Night (feat. GALI)",
+            "artists": [
+              "徐明浩",
+              "GALI"
+            ]
+          },
+          {
+            "rank": 55,
+            "title": "慌啥子嘛",
+            "artists": [
+              "赵本山"
+            ]
+          },
+          {
+            "rank": 56,
+            "title": "梦哑",
+            "artists": [
+              "任然"
+            ]
+          },
+          {
+            "rank": 57,
+            "title": "回到你身边",
+            "artists": [
+              "h3R3"
+            ]
+          },
+          {
+            "rank": 58,
+            "title": "25°C",
+            "artists": [
+              "万妮达Vinida Weng"
+            ]
+          },
+          {
+            "rank": 59,
+            "title": "刻在我心底的名字",
+            "artists": [
+              "卢广仲"
+            ]
+          },
+          {
+            "rank": 60,
+            "title": "锈 (我们两个都拉过勾)",
+            "artists": [
+              "江辰"
+            ]
+          },
+          {
+            "rank": 61,
+            "title": "燕子",
+            "artists": [
+              "徐佳莹"
+            ]
+          },
+          {
+            "rank": 62,
+            "title": "You Are All I Need",
+            "artists": [
+              "FLY COAST",
+              "二宮愛"
+            ]
+          },
+          {
+            "rank": 63,
+            "title": "有我呢",
+            "artists": [
+              "郭一凡"
+            ]
+          },
+          {
+            "rank": 64,
+            "title": "声音的隐喻",
+            "artists": [
+              "徐佳莹"
+            ]
+          },
+          {
+            "rank": 65,
+            "title": "一样的月光",
+            "artists": [
+              "徐佳莹"
+            ]
+          },
+          {
+            "rank": 66,
+            "title": "小胡同",
+            "artists": [
+              "郑润泽"
+            ]
+          },
+          {
+            "rank": 67,
+            "title": "素颜",
+            "artists": [
+              "许嵩",
+              "何曼婷"
+            ]
+          },
+          {
+            "rank": 68,
+            "title": "去北极忘记你",
+            "artists": [
+              "Gareth.T"
+            ]
+          },
+          {
+            "rank": 69,
+            "title": "情歌",
+            "artists": [
+              "梁静茹"
+            ]
+          },
+          {
+            "rank": 70,
+            "title": "有些",
+            "artists": [
+              "颜人中"
+            ]
+          },
+          {
+            "rank": 71,
+            "title": "夏夜最后的烟火",
+            "artists": [
+              "颜人中"
+            ]
+          },
+          {
+            "rank": 72,
+            "title": "慢冷 (Live)",
+            "artists": [
+              "李荣浩"
+            ]
+          },
+          {
+            "rank": 73,
+            "title": "小孩",
+            "artists": [
+              "罗森涛"
+            ]
+          },
+          {
+            "rank": 74,
+            "title": "沦陷",
+            "artists": [
+              "贾格JuggShots"
+            ]
+          },
+          {
+            "rank": 75,
+            "title": "演员",
+            "artists": [
+              "薛之谦"
+            ]
+          },
+          {
+            "rank": 76,
+            "title": "时过境迁",
+            "artists": [
+              "苏艺馨Chency"
+            ]
+          },
+          {
+            "rank": 77,
+            "title": "无 意",
+            "artists": [
+              "加木",
+              "Demxntia"
+            ]
+          },
+          {
+            "rank": 78,
+            "title": "我想念",
+            "artists": [
+              "汪苏泷"
+            ]
+          },
+          {
+            "rank": 79,
+            "title": "多远都要在一起",
+            "artists": [
+              "G.E.M.邓紫棋"
+            ]
+          },
+          {
+            "rank": 80,
+            "title": "我还想她",
+            "artists": [
+              "林俊杰"
+            ]
+          },
+          {
+            "rank": 81,
+            "title": "Marry",
+            "artists": [
+              "Top Barry",
+              "INDEcompany"
+            ]
+          },
+          {
+            "rank": 82,
+            "title": "如果爱忘了 (live)",
+            "artists": [
+              "汪苏泷",
+              "单依纯"
+            ]
+          },
+          {
+            "rank": 83,
+            "title": "富士山下",
+            "artists": [
+              "陈奕迅"
+            ]
+          },
+          {
+            "rank": 84,
+            "title": "爱情讯息",
+            "artists": [
+              "郭静"
+            ]
+          },
+          {
+            "rank": 85,
+            "title": "如果可以",
+            "artists": [
+              "韦礼安"
+            ]
+          },
+          {
+            "rank": 86,
+            "title": "Letting Go",
+            "artists": [
+              "蔡健雅"
+            ]
+          },
+          {
+            "rank": 87,
+            "title": "你的不经意",
+            "artists": [
+              "Fozik佛子克"
+            ]
+          },
+          {
+            "rank": 88,
+            "title": "我好像在哪见过你",
+            "artists": [
+              "薛之谦"
+            ]
+          },
+          {
+            "rank": 89,
+            "title": "玻璃",
+            "artists": [
+              "Gareth.T"
+            ]
+          },
+          {
+            "rank": 90,
+            "title": "你",
+            "artists": [
+              "郑润泽"
+            ]
+          },
+          {
+            "rank": 91,
+            "title": "互删 (我走以后)",
+            "artists": [
+              "江辰"
+            ]
+          },
+          {
+            "rank": 92,
+            "title": "再见太难",
+            "artists": [
+              "利得汇"
+            ]
+          },
+          {
+            "rank": 93,
+            "title": "我爱你",
+            "artists": [
+              "王菲"
+            ]
+          },
+          {
+            "rank": 94,
+            "title": "麦恩莉",
+            "artists": [
+              "方大同"
+            ]
+          },
+          {
+            "rank": 95,
+            "title": "最佳损友",
+            "artists": [
+              "陈奕迅"
+            ]
+          },
+          {
+            "rank": 96,
+            "title": "TAKE ME",
+            "artists": [
+              "G-DRAGON"
+            ]
+          },
+          {
+            "rank": 97,
+            "title": "其实",
+            "artists": [
+              "薛之谦"
+            ]
+          },
+          {
+            "rank": 98,
+            "title": "我爱你但是我要回家",
+            "artists": [
+              "ET",
+              "Happer",
+              "无面小生",
+              "口古口古"
+            ]
+          },
+          {
+            "rank": 99,
+            "title": "知我",
+            "artists": [
+              "国风堂",
+              "哦漏"
+            ]
+          },
+          {
+            "rank": 100,
+            "title": "周旋",
+            "artists": [
+              "王以太",
+              "艾热 AIR"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "网易云新歌榜",
+        "url": "https://xingyuan.beer/board/netease/netease-new",
+        "captured_at": "2026-12-06T01:05:04+08:00",
+        "released_at": "",
+        "tracks": [
+          {
+            "rank": 1,
+            "title": "成全",
+            "artists": [
+              "江辰"
+            ]
+          },
+          {
+            "rank": 2,
+            "title": "冬天又来临",
+            "artists": [
+              "罗言"
+            ]
+          },
+          {
+            "rank": 3,
+            "title": "心动一半",
+            "artists": [
+              "Gareth.T"
+            ]
+          },
+          {
+            "rank": 4,
+            "title": "慌啥子嘛",
+            "artists": [
+              "赵本山"
+            ]
+          },
+          {
+            "rank": 5,
+            "title": "25°C",
+            "artists": [
+              "万妮达Vinida Weng"
+            ]
+          },
+          {
+            "rank": 6,
+            "title": "燕子",
+            "artists": [
+              "徐佳莹"
+            ]
+          },
+          {
+            "rank": 7,
+            "title": "声音的隐喻",
+            "artists": [
+              "徐佳莹"
+            ]
+          },
+          {
+            "rank": 8,
+            "title": "DEPENDS",
+            "artists": [
+              "XG"
+            ]
+          },
+          {
+            "rank": 9,
+            "title": "Light the night",
+            "artists": [
+              "小恐龙"
+            ]
+          },
+          {
+            "rank": 10,
+            "title": "燃 (Live)",
+            "artists": [
+              "容祖儿"
+            ]
+          },
+          {
+            "rank": 11,
+            "title": "百年好合",
+            "artists": [
+              "徐佳莹"
+            ]
+          },
+          {
+            "rank": 12,
+            "title": "烂奇迹(不小心惹了上帝)",
+            "artists": [
+              "杨羊烊"
+            ]
+          },
+          {
+            "rank": 13,
+            "title": "Kiss My Soul (I want you kiss kiss)",
+            "artists": [
+              "Viik潘唯奇"
+            ]
+          },
+          {
+            "rank": 14,
+            "title": "譬如我 (枕头下发霉的梦)",
+            "artists": [
+              "洛天依Official",
+              "姜洄"
+            ]
+          },
+          {
+            "rank": 15,
+            "title": "污点证人 (Live)",
+            "artists": [
+              "薛之谦"
+            ]
+          },
+          {
+            "rank": 16,
+            "title": "Pale Moonlight",
+            "artists": [
+              "宋骏宇",
+              "S1ent"
+            ]
+          },
+          {
+            "rank": 17,
+            "title": "纯友谊",
+            "artists": [
+              "徐佳莹"
+            ]
+          },
+          {
+            "rank": 18,
+            "title": "MR.SAYLESS",
+            "artists": [
+              "THOME",
+              "黄格雷"
+            ]
+          },
+          {
+            "rank": 19,
+            "title": "1000 winters",
+            "artists": [
+              "小北LinY"
+            ]
+          },
+          {
+            "rank": 20,
+            "title": "Letting Go",
+            "artists": [
+              "那英",
+              "蔡健雅"
+            ]
+          },
+          {
+            "rank": 21,
+            "title": "小熊",
+            "artists": [
+              "金志文"
+            ]
+          },
+          {
+            "rank": 22,
+            "title": "锱铢人",
+            "artists": [
+              "徐佳莹"
+            ]
+          },
+          {
+            "rank": 23,
+            "title": "装置艺术",
+            "artists": [
+              "徐佳莹"
+            ]
+          },
+          {
+            "rank": 24,
+            "title": "Love is Blind (Feat. Jung Kook of BTS)",
+            "artists": [
+              "Code Kunst",
+              "Jung Kook"
+            ]
+          },
+          {
+            "rank": 25,
+            "title": "白日梦醒",
+            "artists": [
+              "周太初"
+            ]
+          },
+          {
+            "rank": 26,
+            "title": "Enjoy the trip",
+            "artists": [
+              "谢帝",
+              "艾志恒Asen"
+            ]
+          },
+          {
+            "rank": 27,
+            "title": "走你",
+            "artists": [
+              "肖白_"
+            ]
+          },
+          {
+            "rank": 28,
+            "title": "无中生有 Ex Nihilo",
+            "artists": [
+              "HOYO-MiX",
+              "當山みれい"
+            ]
+          },
+          {
+            "rank": 29,
+            "title": "死神在揣着玫瑰",
+            "artists": [
+              "金金金金金"
+            ]
+          },
+          {
+            "rank": 30,
+            "title": "生如歌",
+            "artists": [
+              "周深"
+            ]
+          },
+          {
+            "rank": 31,
+            "title": "回到你身边 (不插电)",
+            "artists": [
+              "h3R3"
+            ]
+          },
+          {
+            "rank": 32,
+            "title": "你猜",
+            "artists": [
+              "刘回"
+            ]
+          },
+          {
+            "rank": 33,
+            "title": "无人知晓的我",
+            "artists": [
+              "周兴哲"
+            ]
+          },
+          {
+            "rank": 34,
+            "title": "二十几",
+            "artists": [
+              "L13"
+            ]
+          },
+          {
+            "rank": 35,
+            "title": "Light the night（点亮夜晚）",
+            "artists": [
+              "小恐龙"
+            ]
+          },
+          {
+            "rank": 36,
+            "title": "day after day",
+            "artists": [
+              "Venoflame"
+            ]
+          },
+          {
+            "rank": 37,
+            "title": "番茄花",
+            "artists": [
+              "呆呆破"
+            ]
+          },
+          {
+            "rank": 38,
+            "title": "燃 (Live)",
+            "artists": [
+              "颜人中"
+            ]
+          },
+          {
+            "rank": 39,
+            "title": "回声 (live)",
+            "artists": [
+              "曾沛慈"
+            ]
+          },
+          {
+            "rank": 40,
+            "title": "季候风1997",
+            "artists": [
+              "曾舜晞"
+            ]
+          },
+          {
+            "rank": 41,
+            "title": "爱而不得 (Live)",
+            "artists": [
+              "薛之谦",
+              "黄子弘凡"
+            ]
+          },
+          {
+            "rank": 42,
+            "title": "好不容易 (live)",
+            "artists": [
+              "毛不易",
+              "曾沛慈"
+            ]
+          },
+          {
+            "rank": 43,
+            "title": "晚风",
+            "artists": [
+              "鹿晗"
+            ]
+          },
+          {
+            "rank": 44,
+            "title": "VOGUE (feat. Tame Impala & FKA Twigs)",
+            "artists": [
+              "Don Toliver",
+              "Tame Impala",
+              "FKA twigs"
+            ]
+          },
+          {
+            "rank": 45,
+            "title": "Go Easy",
+            "artists": [
+              "Dua Lipa"
+            ]
+          },
+          {
+            "rank": 46,
+            "title": "开口前 (Live)",
+            "artists": [
+              "容祖儿",
+              "薛之谦",
+              "周深",
+              "刘宇宁",
+              "黄子弘凡",
+              "希林娜依高",
+              "陈立农",
+              "喻言",
+              "蒋敦豪",
+              "王一珩OneSD",
+              "R.E.D"
+            ]
+          },
+          {
+            "rank": 47,
+            "title": "Broken Melody",
+            "artists": [
+              "ljz329",
+              "王以太",
+              "饺子"
+            ]
+          },
+          {
+            "rank": 48,
+            "title": "花见",
+            "artists": [
+              "黄丽玲"
+            ]
+          },
+          {
+            "rank": 49,
+            "title": "这个冬天慢点冷吧",
+            "artists": [
+              "Zzh",
+              "李毅恩Lye"
+            ]
+          },
+          {
+            "rank": 50,
+            "title": "City Blue",
+            "artists": [
+              "Mili"
+            ]
+          },
+          {
+            "rank": 51,
+            "title": "Crazy For You",
+            "artists": [
+              "Lana Del Rey"
+            ]
+          },
+          {
+            "rank": 52,
+            "title": "情绪河流",
+            "artists": [
+              "金石"
+            ]
+          },
+          {
+            "rank": 53,
+            "title": "CENTERSTAGE (feat. Roy Blair)",
+            "artists": [
+              "Don Toliver",
+              "Roy Blair"
+            ]
+          },
+          {
+            "rank": 54,
+            "title": "后会友期 (综艺《后会友期》片尾曲)",
+            "artists": [
+              "许飞"
+            ]
+          },
+          {
+            "rank": 55,
+            "title": "The Moment You Saw Me",
+            "artists": [
+              "米卡"
+            ]
+          },
+          {
+            "rank": 56,
+            "title": "NEW LIFE (feat. Ye)",
+            "artists": [
+              "Don Toliver",
+              "Kanye West"
+            ]
+          },
+          {
+            "rank": 57,
+            "title": "Calico Christmas",
+            "artists": [
+              "Lana Del Rey"
+            ]
+          },
+          {
+            "rank": 58,
+            "title": "Love Love Love (live)",
+            "artists": [
+              "刘耀文"
+            ]
+          },
+          {
+            "rank": 59,
+            "title": "MSG (feat. SZA)",
+            "artists": [
+              "Don Toliver",
+              "SZA"
+            ]
+          },
+          {
+            "rank": 60,
+            "title": "$100,000,000",
+            "artists": [
+              "Don Toliver"
+            ]
+          },
+          {
+            "rank": 61,
+            "title": "2 MUCH $ (feat. THE-DREAM)",
+            "artists": [
+              "Don Toliver",
+              "2 MUCH $ (feat. THE-DREAM)"
+            ]
+          },
+          {
+            "rank": 62,
+            "title": "雨落成湖泊",
+            "artists": [
+              "蟹饱王er"
+            ]
+          },
+          {
+            "rank": 63,
+            "title": "王座之上",
+            "artists": [
+              "段奥娟"
+            ]
+          },
+          {
+            "rank": 64,
+            "title": "42",
+            "artists": [
+              "莫文蔚",
+              "Karen Mok & The Masters"
+            ]
+          },
+          {
+            "rank": 65,
+            "title": "Call your name",
+            "artists": [
+              "NCTM",
+              "SHSK",
+              "GuTs",
+              "SHaDow（影）",
+              "Vex"
+            ]
+          },
+          {
+            "rank": 66,
+            "title": "K21 Cypher: 饶舌歌",
+            "artists": [
+              "蛋堡",
+              "国蛋",
+              "葛仲珊",
+              "李英宏",
+              "Leo王",
+              "春艳",
+              "李权哲",
+              "PUZZLEMAN",
+              "DJ MR.GIN",
+              "陳嫺靜",
+              "赵翊帆",
+              "方品融"
+            ]
+          },
+          {
+            "rank": 67,
+            "title": "一壶沸水 (Live)",
+            "artists": [
+              "薛之谦"
+            ]
+          },
+          {
+            "rank": 68,
+            "title": "特效药",
+            "artists": [
+              "江辰"
+            ]
+          },
+          {
+            "rank": 69,
+            "title": "花香 (live)",
+            "artists": [
+              "Tank吕建忠",
+              "曾沛慈"
+            ]
+          },
+          {
+            "rank": 70,
+            "title": "任天堂",
+            "artists": [
+              "G.E.M.邓紫棋"
+            ]
+          },
+          {
+            "rank": 71,
+            "title": "该怎么写我",
+            "artists": [
+              "沈才华"
+            ]
+          },
+          {
+            "rank": 72,
+            "title": "Public Figure",
+            "artists": [
+              "Lil Tjay"
+            ]
+          },
+          {
+            "rank": 73,
+            "title": "不知名关系",
+            "artists": [
+              "Y55"
+            ]
+          },
+          {
+            "rank": 74,
+            "title": "浪漫集结体",
+            "artists": [
+              "Ghost (王琳凯)"
+            ]
+          },
+          {
+            "rank": 75,
+            "title": "很长很长的夏天",
+            "artists": [
+              "房东的猫"
+            ]
+          },
+          {
+            "rank": 76,
+            "title": "最熟悉的陌生人 (live)",
+            "artists": [
+              "毛不易"
+            ]
+          },
+          {
+            "rank": 77,
+            "title": "钱没得，命一条 (feat. 雾都L4WUDU & 王齐铭WatchMe)",
+            "artists": [
+              "刀脚",
+              "王齐铭WatchMe",
+              "雾都L4WUDU"
+            ]
+          },
+          {
+            "rank": 78,
+            "title": "Falling Down into Dreamland",
+            "artists": [
+              "塞壬唱片-MSR",
+              "MossyStone",
+              "留声音乐"
+            ]
+          },
+          {
+            "rank": 79,
+            "title": "渡铃",
+            "artists": [
+              "鬼面P",
+              "洛天依Official"
+            ]
+          },
+          {
+            "rank": 80,
+            "title": "嫉妒心",
+            "artists": [
+              "毛潇曼"
+            ]
+          },
+          {
+            "rank": 81,
+            "title": "CRASH OUT",
+            "artists": [
+              "Herme4"
+            ]
+          },
+          {
+            "rank": 82,
+            "title": "ON调",
+            "artists": [
+              "吉他张",
+              "TOYOKI"
+            ]
+          },
+          {
+            "rank": 83,
+            "title": "女鞋 (Live)",
+            "artists": [
+              "颜人中"
+            ]
+          },
+          {
+            "rank": 84,
+            "title": "广西仔找老婆",
+            "artists": [
+              "拾音"
+            ]
+          },
+          {
+            "rank": 85,
+            "title": "有一位懂我",
+            "artists": [
+              "MC 张天赋"
+            ]
+          },
+          {
+            "rank": 86,
+            "title": "落幕曲",
+            "artists": [
+              "银河小鱼"
+            ]
+          },
+          {
+            "rank": 87,
+            "title": "YOLO",
+            "artists": [
+              "THOME"
+            ]
+          },
+          {
+            "rank": 88,
+            "title": "爱转弯（如果你不爱我）",
+            "artists": [
+              "三官庙红白事之王"
+            ]
+          },
+          {
+            "rank": 89,
+            "title": "仓央情歌",
+            "artists": [
+              "许飞"
+            ]
+          },
+          {
+            "rank": 90,
+            "title": "Renegade",
+            "artists": [
+              "THE SQUAD",
+              "IVE",
+              "PUBG"
+            ]
+          },
+          {
+            "rank": 91,
+            "title": "坏天气",
+            "artists": [
+              "游客j6jsy"
+            ]
+          },
+          {
+            "rank": 92,
+            "title": "小妹别慌",
+            "artists": [
+              "徐晧程徐晧程",
+              "翁杰Winjay"
+            ]
+          },
+          {
+            "rank": 93,
+            "title": "Cherry Candy (Edit)",
+            "artists": [
+              "Lunak"
+            ]
+          },
+          {
+            "rank": 94,
+            "title": "栖息地",
+            "artists": [
+              "Fozik佛子克"
+            ]
+          },
+          {
+            "rank": 95,
+            "title": "起着风",
+            "artists": [
+              "白色海岸The White Coast"
+            ]
+          },
+          {
+            "rank": 96,
+            "title": "他一定很爱你 (live)",
+            "artists": [
+              "陈楚生",
+              "周传雄"
+            ]
+          },
+          {
+            "rank": 97,
+            "title": "IF You",
+            "artists": [
+              "Dailog"
+            ]
+          },
+          {
+            "rank": 98,
+            "title": "苦甜",
+            "artists": [
+              "XMASwu(吴骜)"
+            ]
+          },
+          {
+            "rank": 99,
+            "title": "愿与缘",
+            "artists": [
+              "王赫野",
+              "茜拉"
+            ]
+          },
+          {
+            "rank": 100,
+            "title": "该怎么写我",
+            "artists": [
+              "程响"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "网易云飙升榜",
+        "url": "https://xingyuan.beer/board/netease/netease-rise",
+        "captured_at": "2026-12-06T01:05:04+08:00",
+        "released_at": "",
+        "tracks": [
+          {
+            "rank": 1,
+            "title": "燕子",
+            "artists": [
+              "徐佳莹"
+            ]
+          },
+          {
+            "rank": 2,
+            "title": "声音的隐喻",
+            "artists": [
+              "徐佳莹"
+            ]
+          },
+          {
+            "rank": 3,
+            "title": "乐园",
+            "artists": [
+              "沧桑Cang333",
+              "虎皮蛋",
+              "曲甲"
+            ]
+          },
+          {
+            "rank": 4,
+            "title": "百年好合",
+            "artists": [
+              "徐佳莹"
+            ]
+          },
+          {
+            "rank": 5,
+            "title": "纯友谊",
+            "artists": [
+              "徐佳莹"
+            ]
+          },
+          {
+            "rank": 6,
+            "title": "Pale Moonlight",
+            "artists": [
+              "宋骏宇",
+              "S1ent"
+            ]
+          },
+          {
+            "rank": 7,
+            "title": "装置艺术",
+            "artists": [
+              "徐佳莹"
+            ]
+          },
+          {
+            "rank": 8,
+            "title": "遗失的灵魂",
+            "artists": [
+              "徐佳莹"
+            ]
+          },
+          {
+            "rank": 9,
+            "title": "二十几",
+            "artists": [
+              "L13"
+            ]
+          },
+          {
+            "rank": 10,
+            "title": "好不容易 (live)",
+            "artists": [
+              "毛不易",
+              "曾沛慈"
+            ]
+          },
+          {
+            "rank": 11,
+            "title": "走你",
+            "artists": [
+              "肖白_"
+            ]
+          },
+          {
+            "rank": 12,
+            "title": "Sorry I Don't",
+            "artists": [
+              "Kira"
+            ]
+          },
+          {
+            "rank": 13,
+            "title": "Love You Till the End",
+            "artists": [
+              "PPF"
+            ]
+          },
+          {
+            "rank": 14,
+            "title": "九张机",
+            "artists": [
+              "叶炫清"
+            ]
+          },
+          {
+            "rank": 15,
+            "title": "VOGUE (feat. Tame Impala & FKA Twigs)",
+            "artists": [
+              "Don Toliver",
+              "Tame Impala",
+              "FKA twigs"
+            ]
+          },
+          {
+            "rank": 16,
+            "title": "cant wait you",
+            "artists": [
+              "Herme4",
+              "Zy"
+            ]
+          },
+          {
+            "rank": 17,
+            "title": "CENTERSTAGE (feat. Roy Blair)",
+            "artists": [
+              "Don Toliver",
+              "Roy Blair"
+            ]
+          },
+          {
+            "rank": 18,
+            "title": "就让风吹啊吹",
+            "artists": [
+              "ZT"
+            ]
+          },
+          {
+            "rank": 19,
+            "title": "小熊",
+            "artists": [
+              "金志文"
+            ]
+          },
+          {
+            "rank": 20,
+            "title": "MSG (feat. SZA)",
+            "artists": [
+              "Don Toliver",
+              "SZA"
+            ]
+          },
+          {
+            "rank": 21,
+            "title": "Calico Christmas",
+            "artists": [
+              "Lana Del Rey"
+            ]
+          },
+          {
+            "rank": 22,
+            "title": "NEW LIFE (feat. Ye)",
+            "artists": [
+              "Don Toliver",
+              "Kanye West"
+            ]
+          },
+          {
+            "rank": 23,
+            "title": "99",
+            "artists": [
+              "TizzyT"
+            ]
+          },
+          {
+            "rank": 24,
+            "title": "成全",
+            "artists": [
+              "江辰"
+            ]
+          },
+          {
+            "rank": 25,
+            "title": "2 MUCH $ (feat. THE-DREAM)",
+            "artists": [
+              "Don Toliver",
+              "2 MUCH $ (feat. THE-DREAM)"
+            ]
+          },
+          {
+            "rank": 26,
+            "title": "$100,000,000",
+            "artists": [
+              "Don Toliver"
+            ]
+          },
+          {
+            "rank": 27,
+            "title": "一点点喜欢",
+            "artists": [
+              "邓福如 AFÜ"
+            ]
+          },
+          {
+            "rank": 28,
+            "title": "Falling Down into Dreamland",
+            "artists": [
+              "塞壬唱片-MSR",
+              "MossyStone",
+              "留声音乐"
+            ]
+          },
+          {
+            "rank": 29,
+            "title": "Love is Blind (Feat. Jung Kook of BTS)",
+            "artists": [
+              "Code Kunst",
+              "Jung Kook"
+            ]
+          },
+          {
+            "rank": 30,
+            "title": "江南雪",
+            "artists": [
+              "礼越"
+            ]
+          },
+          {
+            "rank": 31,
+            "title": "一壶沸水 (Live)",
+            "artists": [
+              "薛之谦"
+            ]
+          },
+          {
+            "rank": 32,
+            "title": "苦甜",
+            "artists": [
+              "XMASwu(吴骜)"
+            ]
+          },
+          {
+            "rank": 33,
+            "title": "雨落成湖泊",
+            "artists": [
+              "蟹饱王er"
+            ]
+          },
+          {
+            "rank": 34,
+            "title": "42",
+            "artists": [
+              "莫文蔚",
+              "Karen Mok & The Masters"
+            ]
+          },
+          {
+            "rank": 35,
+            "title": "碎玻璃",
+            "artists": [
+              "7Sharp小朱",
+              "绵阳STAR"
+            ]
+          },
+          {
+            "rank": 36,
+            "title": "Sunburn",
+            "artists": [
+              "Brian Cheng"
+            ]
+          },
+          {
+            "rank": 37,
+            "title": "25°C",
+            "artists": [
+              "万妮达Vinida Weng"
+            ]
+          },
+          {
+            "rank": 38,
+            "title": "很长很长的夏天",
+            "artists": [
+              "房东的猫"
+            ]
+          },
+          {
+            "rank": 39,
+            "title": "他一定很爱你 (live)",
+            "artists": [
+              "陈楚生",
+              "周传雄"
+            ]
+          },
+          {
+            "rank": 40,
+            "title": "布尔斯特",
+            "artists": [
+              "时光乐旅"
+            ]
+          },
+          {
+            "rank": 41,
+            "title": "谢谢一辈子",
+            "artists": [
+              "成龙"
+            ]
+          },
+          {
+            "rank": 42,
+            "title": "Dementia",
+            "artists": [
+              "SuperA邓艺菲",
+              "LÜCY",
+              "Demxntia",
+              "brody"
+            ]
+          },
+          {
+            "rank": 43,
+            "title": "吻得太逼真",
+            "artists": [
+              "张敬轩"
+            ]
+          },
+          {
+            "rank": 44,
+            "title": "SaWaDiKa",
+            "artists": [
+              "LISA"
+            ]
+          },
+          {
+            "rank": 45,
+            "title": "想起你失去你",
+            "artists": [
+              "槑槑MEIMEI乐队"
+            ]
+          },
+          {
+            "rank": 46,
+            "title": "那年夏天",
+            "artists": [
+              "许飞"
+            ]
+          },
+          {
+            "rank": 47,
+            "title": "带我走 (live)",
+            "artists": [
+              "万妮达Vinida Weng",
+              "尤长靖"
+            ]
+          },
+          {
+            "rank": 48,
+            "title": "牡丹亭",
+            "artists": [
+              "平生不晚"
+            ]
+          },
+          {
+            "rank": 49,
+            "title": "阿司匹林 (Live)",
+            "artists": [
+              "王以太"
+            ]
+          },
+          {
+            "rank": 50,
+            "title": "Phonekisses&Can we kiss forever (Mashup Mix)",
+            "artists": [
+              "诅咒之翼·Cursewing"
+            ]
+          },
+          {
+            "rank": 51,
+            "title": "坏女孩",
+            "artists": [
+              "徐良",
+              "小凌"
+            ]
+          },
+          {
+            "rank": 52,
+            "title": "亚海悬城",
+            "artists": [
+              "BOBBYNOPEACE"
+            ]
+          },
+          {
+            "rank": 53,
+            "title": "還好你在身邊",
+            "artists": [
+              "椅子乐团 The Chairs"
+            ]
+          },
+          {
+            "rank": 54,
+            "title": "伞",
+            "artists": [
+              "江辰"
+            ]
+          },
+          {
+            "rank": 55,
+            "title": "孤独的自由",
+            "artists": [
+              "san源"
+            ]
+          },
+          {
+            "rank": 56,
+            "title": "time machine (feat. aren park)",
+            "artists": [
+              "mj apanay",
+              "aren park"
+            ]
+          },
+          {
+            "rank": 57,
+            "title": "生如歌",
+            "artists": [
+              "周深"
+            ]
+          },
+          {
+            "rank": 58,
+            "title": "PROMISE ME",
+            "artists": [
+              "陆羽",
+              "Luxx"
+            ]
+          },
+          {
+            "rank": 59,
+            "title": "愿与愁",
+            "artists": [
+              "林俊杰"
+            ]
+          },
+          {
+            "rank": 60,
+            "title": "我不是主角吗！",
+            "artists": [
+              "洛天依Official",
+              "肖白_",
+              "苦瓜香菜兔"
+            ]
+          },
+          {
+            "rank": 61,
+            "title": "譬如我 (枕头下发霉的梦)",
+            "artists": [
+              "洛天依Official",
+              "姜洄"
+            ]
+          },
+          {
+            "rank": 62,
+            "title": "降温",
+            "artists": [
+              "Zzh"
+            ]
+          },
+          {
+            "rank": 63,
+            "title": "Christmas Came Early",
+            "artists": [
+              "LISA"
+            ]
+          },
+          {
+            "rank": 64,
+            "title": "The Spectre Beat",
+            "artists": [
+              "Rebe11i0N"
+            ]
+          },
+          {
+            "rank": 65,
+            "title": "围城",
+            "artists": [
+              "姜云升",
+              "张雪飞",
+              "Lil.Fred"
+            ]
+          },
+          {
+            "rank": 66,
+            "title": "王座之上",
+            "artists": [
+              "段奥娟"
+            ]
+          },
+          {
+            "rank": 67,
+            "title": "我还想她",
+            "artists": [
+              "林俊杰"
+            ]
+          },
+          {
+            "rank": 68,
+            "title": "玄鸟",
+            "artists": [
+              "CashTrippy"
+            ]
+          },
+          {
+            "rank": 69,
+            "title": "无人知晓的我",
+            "artists": [
+              "周兴哲"
+            ]
+          },
+          {
+            "rank": 70,
+            "title": "古德寺的夏天没有蝉鸣",
+            "artists": [
+              "岁屿屿"
+            ]
+          },
+          {
+            "rank": 71,
+            "title": "Alegria (Deep House)",
+            "artists": [
+              "Black"
+            ]
+          },
+          {
+            "rank": 72,
+            "title": "You Exist",
+            "artists": [
+              "salem ilese"
+            ]
+          },
+          {
+            "rank": 73,
+            "title": "Yours to Break",
+            "artists": [
+              "晴天吃雪糕"
+            ]
+          },
+          {
+            "rank": 74,
+            "title": "Sweet Tonight 2.0",
+            "artists": [
+              "槲寄生乐队"
+            ]
+          },
+          {
+            "rank": 75,
+            "title": "hate that i made you love me (live from the eternal sunshine tour)",
+            "artists": [
+              "Ariana Grande"
+            ]
+          },
+          {
+            "rank": 76,
+            "title": "ME JALO",
+            "artists": [
+              "Fuerza Regida",
+              "Grupo Frontera"
+            ]
+          },
+          {
+            "rank": 77,
+            "title": "Omen（博学者之怒）",
+            "artists": [
+              "DJA乐",
+              "HiLXG"
+            ]
+          },
+          {
+            "rank": 78,
+            "title": "BRE@TH//LESS",
+            "artists": [
+              "澤野弘之"
+            ]
+          },
+          {
+            "rank": 79,
+            "title": "How Long",
+            "artists": [
+              "Charlie Puth"
+            ]
+          },
+          {
+            "rank": 80,
+            "title": "谢谢一辈子",
+            "artists": [
+              "成龙"
+            ]
+          },
+          {
+            "rank": 81,
+            "title": "With",
+            "artists": [
+              "RESCENE"
+            ]
+          },
+          {
+            "rank": 82,
+            "title": "Stan",
+            "artists": [
+              "Eminem",
+              "Dido"
+            ]
+          },
+          {
+            "rank": 83,
+            "title": "出现又离开 (Live)",
+            "artists": [
+              "梁博"
+            ]
+          },
+          {
+            "rank": 84,
+            "title": "Infinite",
+            "artists": [
+              "Valence"
+            ]
+          },
+          {
+            "rank": 85,
+            "title": "坏天气",
+            "artists": [
+              "游客j6jsy"
+            ]
+          },
+          {
+            "rank": 86,
+            "title": "나의 사춘기에게",
+            "artists": [
+              "脸红的思春期"
+            ]
+          },
+          {
+            "rank": 87,
+            "title": "Love You Again",
+            "artists": [
+              "韦礼安",
+              "Tension"
+            ]
+          },
+          {
+            "rank": 88,
+            "title": "我们万岁",
+            "artists": [
+              "陈奕迅",
+              "eason and the duo band"
+            ]
+          },
+          {
+            "rank": 89,
+            "title": "Se Me Nota (Agarrame) (Prod by B-One)",
+            "artists": [
+              "Chimbala",
+              "Omega"
+            ]
+          },
+          {
+            "rank": 90,
+            "title": "Whisper a Secret to Me",
+            "artists": [
+              "塞壬唱片-MSR",
+              "Adam Gubman"
+            ]
+          },
+          {
+            "rank": 91,
+            "title": "猜不透",
+            "artists": [
+              "丁当"
+            ]
+          },
+          {
+            "rank": 92,
+            "title": "Take Me Hand",
+            "artists": [
+              "DAISHI DANCE",
+              "Cécile Corbel"
+            ]
+          },
+          {
+            "rank": 93,
+            "title": "足够",
+            "artists": [
+              "周星星"
+            ]
+          },
+          {
+            "rank": 94,
+            "title": "出走颂",
+            "artists": [
+              "普阿山",
+              "MoonJellies"
+            ]
+          },
+          {
+            "rank": 95,
+            "title": "FALLEN ANGEL",
+            "artists": [
+              "JENNIE"
+            ]
+          },
+          {
+            "rank": 96,
+            "title": "天空之境",
+            "artists": [
+              "M3mo",
+              "失落花园_"
+            ]
+          },
+          {
+            "rank": 97,
+            "title": "Prankstar (Feat. DPR IAN)",
+            "artists": [
+              "Code Kunst",
+              "DPR IAN"
+            ]
+          },
+          {
+            "rank": 98,
+            "title": "愿与愁",
+            "artists": [
+              "林俊杰"
+            ]
+          },
+          {
+            "rank": 99,
+            "title": "ELECTROSOULS",
+            "artists": [
+              "HARDX",
+              "NX!ZE",
+              "HRXSTAL"
+            ]
+          },
+          {
+            "rank": 100,
+            "title": "The Lost Seasons",
+            "artists": [
+              "美波"
+            ]
+          }
+        ]
+      }
+    ],
+    "note": "已读取 9 张音乐榜，试听状态等待实查。"
+  },
+  "topics": {
+    "items": [],
+    "note": "候选等待核对原帖、近期热度和跟进理由。"
+  },
+  "videos": {
+    "items": [],
+    "note": "等待确认原帖画面、近期热度和同一时点的赞评藏转。"
+  },
+  "sources": [
+    {
+      "label": "抖音热榜",
+      "url": "https://www.douyin.com/share/billboard"
+    },
+    {
+      "label": "抖音挑战榜",
+      "url": "https://xingyuan.beer/board/douyin/douyin-challenge"
+    },
+    {
+      "label": "识曲榜｜Shazam 中国 Top 200",
+      "url": "https://www.shazam.com/charts/top-200/china"
+    },
+    {
+      "label": "人工查原帖｜抖音同款、同体量账号与评论",
+      "url": "https://www.douyin.com/search/翻唱"
+    },
+    {
+      "label": "同款增长｜飞瓜抖音功能说明",
+      "url": "https://dy.feigua.cn/help/detail/23/7.html"
+    },
+    {
+      "label": "快手用歌｜飞瓜快手功能说明",
+      "url": "https://ks.feigua.cn/help/detail/1101/9.html"
+    },
+    {
+      "label": "人工查需求｜小红书搜歌名＋降调、和弦",
+      "url": "https://www.xiaohongshu.com/explore"
+    },
+    {
+      "label": "人工查改编｜B站搜歌名＋翻唱、教学",
+      "url": "https://search.bilibili.com/"
+    },
+    {
+      "label": "海外拍法｜YouTube Shorts 全球日榜",
+      "url": "https://charts.youtube.com/charts/TopShortsSongs/global/daily"
+    },
+    {
+      "label": "海外拍法｜TikTok 创意中心（美国）",
+      "url": "https://ads.tiktok.com/creative/creativeCenter/trends?region=US"
+    },
+    {
+      "label": "登录复盘｜抖音创作者中心",
+      "url": "https://creator.douyin.com/"
+    },
+    {
+      "label": "断网补全计划",
+      "url": "https://api.bilibili.com/x/polymer/web-space/seasons_archives_list?mid=646732586&season_id=1737772&sort_reverse=true&page_num=1&page_size=10"
+    },
+    {
+      "label": "梗Book",
+      "url": "https://www.gengbook.com/feed.php"
+    },
+    {
+      "label": "AIHOT 精选",
+      "url": "https://aihot.news/"
+    },
+    {
+      "label": "抖音热榜快照",
+      "url": "https://www.iesdouyin.com/web/api/v2/hotsearch/billboard/word/"
+    }
+  ],
+  "notes": [
+    "断网补全计划：已读取，待核原帖。",
+    "梗Book：暂未取到。"
+  ],
+  "douyin": {
+    "checked_at": "2026-12-06T01:10:42+08:00",
+    "as_of": "2026-12-06 01:07:56",
+    "items": [
+      {
+        "title": "陈伯血战到底杯决赛之夜",
+        "rank": 1,
+        "heat": 12110770,
+        "url": "https://www.douyin.com/search/%E9%99%88%E4%BC%AF%E8%A1%80%E6%88%98%E5%88%B0%E5%BA%95%E6%9D%AF%E5%86%B3%E8%B5%9B%E4%B9%8B%E5%A4%9C"
+      },
+      {
+        "title": "隧道内起火应该怎么办",
+        "rank": 2,
+        "heat": 11481992,
+        "url": "https://www.douyin.com/search/%E9%9A%A7%E9%81%93%E5%86%85%E8%B5%B7%E7%81%AB%E5%BA%94%E8%AF%A5%E6%80%8E%E4%B9%88%E5%8A%9E"
+      },
+      {
+        "title": "天问二号首次成功开展小行星采样",
+        "rank": 3,
+        "heat": 11474098,
+        "url": "https://www.douyin.com/search/%E5%A4%A9%E9%97%AE%E4%BA%8C%E5%8F%B7%E9%A6%96%E6%AC%A1%E6%88%90%E5%8A%9F%E5%BC%80%E5%B1%95%E5%B0%8F%E8%A1%8C%E6%98%9F%E9%87%87%E6%A0%B7"
+      },
+      {
+        "title": "冷都女妆容的韩系御姐味拉满了",
+        "rank": 4,
+        "heat": 11020877,
+        "url": "https://www.douyin.com/search/%E5%86%B7%E9%83%BD%E5%A5%B3%E5%A6%86%E5%AE%B9%E7%9A%84%E9%9F%A9%E7%B3%BB%E5%BE%A1%E5%A7%90%E5%91%B3%E6%8B%89%E6%BB%A1%E4%BA%86"
+      },
+      {
+        "title": "湘潭夺冠球迷第二现场狂欢",
+        "rank": 5,
+        "heat": 10444026,
+        "url": "https://www.douyin.com/search/%E6%B9%98%E6%BD%AD%E5%A4%BA%E5%86%A0%E7%90%83%E8%BF%B7%E7%AC%AC%E4%BA%8C%E7%8E%B0%E5%9C%BA%E7%8B%82%E6%AC%A2"
+      },
+      {
+        "title": "听说峨眉弟子的武器是发簪",
+        "rank": 6,
+        "heat": 10394869,
+        "url": "https://www.douyin.com/search/%E5%90%AC%E8%AF%B4%E5%B3%A8%E7%9C%89%E5%BC%9F%E5%AD%90%E7%9A%84%E6%AD%A6%E5%99%A8%E6%98%AF%E5%8F%91%E7%B0%AA"
+      },
+      {
+        "title": "东北没有让人失望的冬天",
+        "rank": 7,
+        "heat": 9274575,
+        "url": "https://www.douyin.com/search/%E4%B8%9C%E5%8C%97%E6%B2%A1%E6%9C%89%E8%AE%A9%E4%BA%BA%E5%A4%B1%E6%9C%9B%E7%9A%84%E5%86%AC%E5%A4%A9"
+      },
+      {
+        "title": "火旺动画开播",
+        "rank": 8,
+        "heat": 9207803,
+        "url": "https://www.douyin.com/search/%E7%81%AB%E6%97%BA%E5%8A%A8%E7%94%BB%E5%BC%80%E6%92%AD"
+      },
+      {
+        "title": "逆战未来灵笼联动给到夯",
+        "rank": 9,
+        "heat": 9201616,
+        "url": "https://www.douyin.com/search/%E9%80%86%E6%88%98%E6%9C%AA%E6%9D%A5%E7%81%B5%E7%AC%BC%E8%81%94%E5%8A%A8%E7%BB%99%E5%88%B0%E5%A4%AF"
+      },
+      {
+        "title": "猎鹰跌入生死边缘",
+        "rank": 10,
+        "heat": 9160999,
+        "url": "https://www.douyin.com/search/%E7%8C%8E%E9%B9%B0%E8%B7%8C%E5%85%A5%E7%94%9F%E6%AD%BB%E8%BE%B9%E7%BC%98"
+      },
+      {
+        "title": "抖音商城双12省心好券来了",
+        "rank": 11,
+        "heat": 9150563,
+        "url": "https://www.douyin.com/search/%E6%8A%96%E9%9F%B3%E5%95%86%E5%9F%8E%E5%8F%8C12%E7%9C%81%E5%BF%83%E5%A5%BD%E5%88%B8%E6%9D%A5%E4%BA%86"
+      },
+      {
+        "title": "张凌赫权威入场",
+        "rank": 12,
+        "heat": 9116928,
+        "url": "https://www.douyin.com/search/%E5%BC%A0%E5%87%8C%E8%B5%AB%E6%9D%83%E5%A8%81%E5%85%A5%E5%9C%BA"
+      },
+      {
+        "title": "当心“流感”谣言换马甲",
+        "rank": 13,
+        "heat": 9082986,
+        "url": "https://www.douyin.com/search/%E5%BD%93%E5%BF%83%E2%80%9C%E6%B5%81%E6%84%9F%E2%80%9D%E8%B0%A3%E8%A8%80%E6%8D%A2%E9%A9%AC%E7%94%B2"
+      },
+      {
+        "title": "跟着晓艳老师在抖音学英语",
+        "rank": 14,
+        "heat": 9077632,
+        "url": "https://www.douyin.com/search/%E8%B7%9F%E7%9D%80%E6%99%93%E8%89%B3%E8%80%81%E5%B8%88%E5%9C%A8%E6%8A%96%E9%9F%B3%E5%AD%A6%E8%8B%B1%E8%AF%AD"
+      },
+      {
+        "title": "看不出化了妆的伪素颜",
+        "rank": 15,
+        "heat": 8946875,
+        "url": "https://www.douyin.com/search/%E7%9C%8B%E4%B8%8D%E5%87%BA%E5%8C%96%E4%BA%86%E5%A6%86%E7%9A%84%E4%BC%AA%E7%B4%A0%E9%A2%9C"
+      },
+      {
+        "title": "圣诞节美甲可以安排起来了",
+        "rank": 16,
+        "heat": 8900081,
+        "url": "https://www.douyin.com/search/%E5%9C%A3%E8%AF%9E%E8%8A%82%E7%BE%8E%E7%94%B2%E5%8F%AF%E4%BB%A5%E5%AE%89%E6%8E%92%E8%B5%B7%E6%9D%A5%E4%BA%86"
+      },
+      {
+        "title": "王楚然丞磊成何体统超强售后",
+        "rank": 17,
+        "heat": 8830770,
+        "url": "https://www.douyin.com/search/%E7%8E%8B%E6%A5%9A%E7%84%B6%E4%B8%9E%E7%A3%8A%E6%88%90%E4%BD%95%E4%BD%93%E7%BB%9F%E8%B6%85%E5%BC%BA%E5%94%AE%E5%90%8E"
+      },
+      {
+        "title": "明星工作室都开始叮铃铃了",
+        "rank": 18,
+        "heat": 8799984,
+        "url": "https://www.douyin.com/search/%E6%98%8E%E6%98%9F%E5%B7%A5%E4%BD%9C%E5%AE%A4%E9%83%BD%E5%BC%80%E5%A7%8B%E5%8F%AE%E9%93%83%E9%93%83%E4%BA%86"
+      },
+      {
+        "title": "这是最权威的覆面系变装",
+        "rank": 19,
+        "heat": 8681948,
+        "url": "https://www.douyin.com/search/%E8%BF%99%E6%98%AF%E6%9C%80%E6%9D%83%E5%A8%81%E7%9A%84%E8%A6%86%E9%9D%A2%E7%B3%BB%E5%8F%98%E8%A3%85"
+      },
+      {
+        "title": "直击尖叫之夜红毯",
+        "rank": 20,
+        "heat": 8542467,
+        "url": "https://www.douyin.com/search/%E7%9B%B4%E5%87%BB%E5%B0%96%E5%8F%AB%E4%B9%8B%E5%A4%9C%E7%BA%A2%E6%AF%AF"
+      },
+      {
+        "title": "逐玉尖叫之夜年度剧王",
+        "rank": 21,
+        "heat": 8382700,
+        "url": "https://www.douyin.com/search/%E9%80%90%E7%8E%89%E5%B0%96%E5%8F%AB%E4%B9%8B%E5%A4%9C%E5%B9%B4%E5%BA%A6%E5%89%A7%E7%8E%8B"
+      },
+      {
+        "title": "尖叫之夜到达穿搭穿出四季感",
+        "rank": 22,
+        "heat": 8316479,
+        "url": "https://www.douyin.com/search/%E5%B0%96%E5%8F%AB%E4%B9%8B%E5%A4%9C%E5%88%B0%E8%BE%BE%E7%A9%BF%E6%90%AD%E7%A9%BF%E5%87%BA%E5%9B%9B%E5%AD%A3%E6%84%9F"
+      },
+      {
+        "title": "内娱进入神图单发时代",
+        "rank": 23,
+        "heat": 8132282,
+        "url": "https://www.douyin.com/search/%E5%86%85%E5%A8%B1%E8%BF%9B%E5%85%A5%E7%A5%9E%E5%9B%BE%E5%8D%95%E5%8F%91%E6%97%B6%E4%BB%A3"
+      },
+      {
+        "title": "刘晓艳来三角洲教四六级了",
+        "rank": 24,
+        "heat": 8073106,
+        "url": "https://www.douyin.com/search/%E5%88%98%E6%99%93%E8%89%B3%E6%9D%A5%E4%B8%89%E8%A7%92%E6%B4%B2%E6%95%99%E5%9B%9B%E5%85%AD%E7%BA%A7%E4%BA%86"
+      },
+      {
+        "title": "叮铃铃一响硬照出场",
+        "rank": 25,
+        "heat": 8009198,
+        "url": "https://www.douyin.com/search/%E5%8F%AE%E9%93%83%E9%93%83%E4%B8%80%E5%93%8D%E7%A1%AC%E7%85%A7%E5%87%BA%E5%9C%BA"
+      },
+      {
+        "title": "白鹿就这样暴力长开",
+        "rank": 26,
+        "heat": 7935401,
+        "url": "https://www.douyin.com/search/%E7%99%BD%E9%B9%BF%E5%B0%B1%E8%BF%99%E6%A0%B7%E6%9A%B4%E5%8A%9B%E9%95%BF%E5%BC%80"
+      },
+      {
+        "title": "暴力清空这块我没输过",
+        "rank": 27,
+        "heat": 7836297,
+        "url": "https://www.douyin.com/search/%E6%9A%B4%E5%8A%9B%E6%B8%85%E7%A9%BA%E8%BF%99%E5%9D%97%E6%88%91%E6%B2%A1%E8%BE%93%E8%BF%87"
+      },
+      {
+        "title": "王嘉尔宁波演唱会",
+        "rank": 28,
+        "heat": 7813281,
+        "url": "https://www.douyin.com/search/%E7%8E%8B%E5%98%89%E5%B0%94%E5%AE%81%E6%B3%A2%E6%BC%94%E5%94%B1%E4%BC%9A"
+      },
+      {
+        "title": "成毅白色刺绣西装亮相尖叫之夜",
+        "rank": 29,
+        "heat": 7807686,
+        "url": "https://www.douyin.com/search/%E6%88%90%E6%AF%85%E7%99%BD%E8%89%B2%E5%88%BA%E7%BB%A3%E8%A5%BF%E8%A3%85%E4%BA%AE%E7%9B%B8%E5%B0%96%E5%8F%AB%E4%B9%8B%E5%A4%9C"
+      },
+      {
+        "title": "湘潭队夺得2026年湘超冠军",
+        "rank": 30,
+        "heat": 7795031,
+        "url": "https://www.douyin.com/search/%E6%B9%98%E6%BD%AD%E9%98%9F%E5%A4%BA%E5%BE%972026%E5%B9%B4%E6%B9%98%E8%B6%85%E5%86%A0%E5%86%9B"
+      },
+      {
+        "title": "一个人孤独的自由",
+        "rank": 31,
+        "heat": 7789496,
+        "url": "https://www.douyin.com/search/%E4%B8%80%E4%B8%AA%E4%BA%BA%E5%AD%A4%E7%8B%AC%E7%9A%84%E8%87%AA%E7%94%B1"
+      },
+      {
+        "title": "星期六是蓝色的怎么说呢",
+        "rank": 32,
+        "heat": 7784193,
+        "url": "https://www.douyin.com/search/%E6%98%9F%E6%9C%9F%E5%85%AD%E6%98%AF%E8%93%9D%E8%89%B2%E7%9A%84%E6%80%8E%E4%B9%88%E8%AF%B4%E5%91%A2"
+      },
+      {
+        "title": "螃蟹舞手势舞挑战",
+        "rank": 33,
+        "heat": 7777763,
+        "url": "https://www.douyin.com/search/%E8%9E%83%E8%9F%B9%E8%88%9E%E6%89%8B%E5%8A%BF%E8%88%9E%E6%8C%91%E6%88%98"
+      },
+      {
+        "title": "扮相神似刘亦菲的戏曲姑娘",
+        "rank": 34,
+        "heat": 7772170,
+        "url": "https://www.douyin.com/search/%E6%89%AE%E7%9B%B8%E7%A5%9E%E4%BC%BC%E5%88%98%E4%BA%A6%E8%8F%B2%E7%9A%84%E6%88%8F%E6%9B%B2%E5%A7%91%E5%A8%98"
+      },
+      {
+        "title": "没天赋的我也在开花",
+        "rank": 35,
+        "heat": 7766817,
+        "url": "https://www.douyin.com/search/%E6%B2%A1%E5%A4%A9%E8%B5%8B%E7%9A%84%E6%88%91%E4%B9%9F%E5%9C%A8%E5%BC%80%E8%8A%B1"
+      },
+      {
+        "title": "星布谷地游玩体验报告",
+        "rank": 36,
+        "heat": 7739296,
+        "url": "https://www.douyin.com/search/%E6%98%9F%E5%B8%83%E8%B0%B7%E5%9C%B0%E6%B8%B8%E7%8E%A9%E4%BD%93%E9%AA%8C%E6%8A%A5%E5%91%8A"
+      },
+      {
+        "title": "周杰伦演唱会串烧是谁的青春",
+        "rank": 37,
+        "heat": 7738213,
+        "url": "https://www.douyin.com/search/%E5%91%A8%E6%9D%B0%E4%BC%A6%E6%BC%94%E5%94%B1%E4%BC%9A%E4%B8%B2%E7%83%A7%E6%98%AF%E8%B0%81%E7%9A%84%E9%9D%92%E6%98%A5"
+      },
+      {
+        "title": "敖瑞鹏工作室拿下大结果",
+        "rank": 38,
+        "heat": 7735166,
+        "url": "https://www.douyin.com/search/%E6%95%96%E7%91%9E%E9%B9%8F%E5%B7%A5%E4%BD%9C%E5%AE%A4%E6%8B%BF%E4%B8%8B%E5%A4%A7%E7%BB%93%E6%9E%9C"
+      },
+      {
+        "title": "水母烟花一放过年氛围就来了",
+        "rank": 39,
+        "heat": 7734531,
+        "url": "https://www.douyin.com/search/%E6%B0%B4%E6%AF%8D%E7%83%9F%E8%8A%B1%E4%B8%80%E6%94%BE%E8%BF%87%E5%B9%B4%E6%B0%9B%E5%9B%B4%E5%B0%B1%E6%9D%A5%E4%BA%86"
+      },
+      {
+        "title": "山西阳城特色火锅暖到心坎",
+        "rank": 40,
+        "heat": 7732898,
+        "url": "https://www.douyin.com/search/%E5%B1%B1%E8%A5%BF%E9%98%B3%E5%9F%8E%E7%89%B9%E8%89%B2%E7%81%AB%E9%94%85%E6%9A%96%E5%88%B0%E5%BF%83%E5%9D%8E"
+      },
+      {
+        "title": "林树扶贫陈赫豪取七连撤",
+        "rank": 41,
+        "heat": 7723944,
+        "url": "https://www.douyin.com/search/%E6%9E%97%E6%A0%91%E6%89%B6%E8%B4%AB%E9%99%88%E8%B5%AB%E8%B1%AA%E5%8F%96%E4%B8%83%E8%BF%9E%E6%92%A4"
+      },
+      {
+        "title": "我不是戏神黄昏社闯入尖叫红毯",
+        "rank": 42,
+        "heat": 7722295,
+        "url": "https://www.douyin.com/search/%E6%88%91%E4%B8%8D%E6%98%AF%E6%88%8F%E7%A5%9E%E9%BB%84%E6%98%8F%E7%A4%BE%E9%97%AF%E5%85%A5%E5%B0%96%E5%8F%AB%E7%BA%A2%E6%AF%AF"
+      },
+      {
+        "title": "龙王传说制作方从玄机换成原力",
+        "rank": 43,
+        "heat": 7707472,
+        "url": "https://www.douyin.com/search/%E9%BE%99%E7%8E%8B%E4%BC%A0%E8%AF%B4%E5%88%B6%E4%BD%9C%E6%96%B9%E4%BB%8E%E7%8E%84%E6%9C%BA%E6%8D%A2%E6%88%90%E5%8E%9F%E5%8A%9B"
+      },
+      {
+        "title": "方圆脸韩系上镜妆",
+        "rank": 44,
+        "heat": 7704510,
+        "url": "https://www.douyin.com/search/%E6%96%B9%E5%9C%86%E8%84%B8%E9%9F%A9%E7%B3%BB%E4%B8%8A%E9%95%9C%E5%A6%86"
+      },
+      {
+        "title": "座山雕才是中性风穿搭的神",
+        "rank": 45,
+        "heat": 7702753,
+        "url": "https://www.douyin.com/search/%E5%BA%A7%E5%B1%B1%E9%9B%95%E6%89%8D%E6%98%AF%E4%B8%AD%E6%80%A7%E9%A3%8E%E7%A9%BF%E6%90%AD%E7%9A%84%E7%A5%9E"
+      },
+      {
+        "title": "给给给苹果糖添麻烦了",
+        "rank": 46,
+        "heat": 7699240,
+        "url": "https://www.douyin.com/search/%E7%BB%99%E7%BB%99%E7%BB%99%E8%8B%B9%E6%9E%9C%E7%B3%96%E6%B7%BB%E9%BA%BB%E7%83%A6%E4%BA%86"
+      },
+      {
+        "title": "尖叫之夜首波艺人物料",
+        "rank": 47,
+        "heat": 7695450,
+        "url": "https://www.douyin.com/search/%E5%B0%96%E5%8F%AB%E4%B9%8B%E5%A4%9C%E9%A6%96%E6%B3%A2%E8%89%BA%E4%BA%BA%E7%89%A9%E6%96%99"
+      },
+      {
+        "title": "阿尔山冬日不冻河奇景",
+        "rank": 48,
+        "heat": 7694942,
+        "url": "https://www.douyin.com/search/%E9%98%BF%E5%B0%94%E5%B1%B1%E5%86%AC%E6%97%A5%E4%B8%8D%E5%86%BB%E6%B2%B3%E5%A5%87%E6%99%AF"
+      },
+      {
+        "title": "边伯贤把粉丝比作最闪亮的星星",
+        "rank": 49,
+        "heat": 7692543,
+        "url": "https://www.douyin.com/search/%E8%BE%B9%E4%BC%AF%E8%B4%A4%E6%8A%8A%E7%B2%89%E4%B8%9D%E6%AF%94%E4%BD%9C%E6%9C%80%E9%97%AA%E4%BA%AE%E7%9A%84%E6%98%9F%E6%98%9F"
+      },
+      {
+        "title": "ONER北京演唱会",
+        "rank": 50,
+        "heat": 7686816,
+        "url": "https://www.douyin.com/search/ONER%E5%8C%97%E4%BA%AC%E6%BC%94%E5%94%B1%E4%BC%9A"
+      }
+    ]
+  },
+  "aihot": {
+    "checked_at": "2026-12-06T01:10:42+08:00",
+    "items": [
+      {
+        "title": "英伟达向SEC提交延迟申报通知，披露内控缺陷与合规复查",
+        "url": "https://aihot.news/items/sqbb92hcs1b2frvp8i677ffej",
+        "source": "TechCrunch：AI",
+        "published": "12-05 09:29",
+        "original": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/"
+      },
+      {
+        "title": "Replit CTO 谈加密的 Y2Q 时刻：已为全部发布应用启用后量子加密",
+        "url": "https://aihot.news/items/gg2sz2b9b034enbcgwnhtjry2",
+        "source": "Replit：Blog",
+        "published": "12-05 08:00",
+        "original": "https://replit.com/blog/encryption-y2k-moment"
+      },
+      {
+        "title": "OpenAI 总裁布罗克曼发内部备忘录：IPO 前以营收增长取代用户数为核心指标",
+        "url": "https://aihot.news/items/ykpqhx2alv7ss0vxgwg92i9ez",
+        "source": "IT之家·人工智能",
+        "published": "12-05 07:11",
+        "original": "https://www.ithome.com/1/037/328.htm"
+      },
+      {
+        "title": "SemiAnalysis 分析美国会听证后中美 AI 芯片政策升级与走私数据",
+        "url": "https://aihot.news/items/rdickp8zooc1r408faowh23p6",
+        "source": "SemiAnalysis",
+        "published": "12-05 06:19",
+        "original": "https://newsletter.semianalysis.com/p/no-red-flags-jensen-is-back-but-things"
+      },
+      {
+        "title": "Claude Code 用 tool_search_tool_bm25 将多 server MCP 定义开销削减 85% 以上",
+        "url": "https://aihot.news/items/ylb7j6indgsy8gdhk42eb28qu",
+        "source": "Ado Kukic",
+        "published": "12-05 06:50",
+        "original": "https://x.com/adocomplete/status/2128985231051120656"
+      },
+      {
+        "title": "UC Berkeley 团队发布 FantasticML 基准，专家验证 48 项任务评测智能体 ML 研究能力",
+        "url": "https://aihot.news/items/chy1pqqfkaza4gi6mqhzrbuaj",
+        "source": "Berkeley RDI：Blog",
+        "published": "12-03 08:00",
+        "original": "https://rdi.berkeley.edu/blog/fantasticml"
+      },
+      {
+        "title": "Amazon 发布 Chronos-3：用自然语言引导时间序列预测",
+        "url": "https://aihot.news/items/arkg6payphdrjnlot6nq4h5bp",
+        "source": "Amazon Science",
+        "published": "12-05 05:43",
+        "original": "https://www.amazon.science/blog/introducing-chronos-3-steering-forecasts-with-natural-language"
+      },
+      {
+        "title": "Artificial Analysis 评测 MiniMax M4：Intelligence Index 得 47 分，追平 Kimi K3.1 Pro 且成本不到一半",
+        "url": "https://aihot.news/items/l4dyurt3s2ni3h3vszs01mw78",
+        "source": "Artificial Analysis",
+        "published": "12-05 04:27",
+        "original": "https://x.com/ArtificialAnlys/status/2128949346867843393"
+      },
+      {
+        "title": "Recraft 实测 FLUX 3.1 Image：与 FLUX 3 Image 和 Recraft V4.1 Pro 对比",
+        "url": "https://aihot.news/items/oc3bmsuf0nogeb0ov3mvxmhha",
+        "source": "Recraft 自有模型与设计产品",
+        "published": "12-04 08:00",
+        "original": "https://www.recraft.ai/blog/flux-3-1-image"
+      },
+      {
+        "title": "Anthropic 首席科学家回应 OpenAI 前沿限速提案，公开预训练损失曲线并指出损失指标的三个缺陷",
+        "url": "https://aihot.news/items/gy26m1p5q53urk3m8f1sef2oy",
+        "source": "Anthropic：Research",
+        "published": "12-04 00:00",
+        "original": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier"
+      }
+    ]
+  },
+  "meme_candidates": [
+    {
+      "title": "弗雷尔卓德民谣",
+      "url": "https://www.bilibili.com/video/BV1Q91Hz1Ev4/",
+      "published": "2026-11-27T18:00:00+08:00",
+      "source": "断网补全计划"
+    },
+    {
+      "title": "宇宙bp",
+      "url": "https://www.bilibili.com/video/BV1Q91Hz1Ev4/",
+      "published": "2026-11-27T18:00:00+08:00",
+      "source": "断网补全计划"
+    },
+    {
+      "title": "侏罗纪大战",
+      "url": "https://www.bilibili.com/video/BV1Q91Hz1Ev4/",
+      "published": "2026-11-27T18:00:00+08:00",
+      "source": "断网补全计划"
+    },
+    {
+      "title": "AI攻破黎曼猜想",
+      "url": "https://www.bilibili.com/video/BV1Q91Hz1Ev4/",
+      "published": "2026-11-27T18:00:00+08:00",
+      "source": "断网补全计划"
+    },
+    {
+      "title": "千问攻破人类方舟",
+      "url": "https://www.bilibili.com/video/BV1Q91Hz1Ev4/",
+      "published": "2026-11-27T18:00:00+08:00",
+      "source": "断网补全计划"
+    },
+    {
+      "title": "deepseek限额",
+      "url": "https://www.bilibili.com/video/BV1Q91Hz1Ev4/",
+      "published": "2026-11-27T18:00:00+08:00",
+      "source": "断网补全计划"
+    },
+    {
+      "title": "长指甲定律",
+      "url": "https://www.bilibili.com/video/BV1Q91Hz1Ev4/",
+      "published": "2026-11-27T18:00:00+08:00",
+      "source": "断网补全计划"
+    },
+    {
+      "title": "儿歌涨价",
+      "url": "https://www.bilibili.com/video/BV1Q91Hz1Ev4/",
+      "published": "2026-11-27T18:00:00+08:00",
+      "source": "断网补全计划"
+    },
+    {
+      "title": "tree tree",
+      "url": "https://www.bilibili.com/video/BV1Q91Hz1Ev4/",
+      "published": "2026-11-27T18:00:00+08:00",
+      "source": "断网补全计划"
+    }
+  ]
+}
